@@ -1,0 +1,36 @@
+ORIGINAL SOURCE VERIFIED: 143 files
+DOCRED LOCK VERIFIED: asym_16_8_4 {"alias":true,"caps":{"base":16384,"gap":8192,"verifier":4096},"effort":null,"gap":true,"kg":"historical","rounds":1,"verifier":true,"web":true}
+fincausal: 967 rows; ontology=fibocoreplus; KG verified {'num_docs': 24, 'num_triples': 24, 'num_nodes': 48, 'num_edges': 24}; KG-source ID overlap=24; 3 shot rows, 2 distinct IDs
+  examples: ['FinCausal - a39155e8dec741b9', 'FinCausal - a39155e8dec741b9', 'FinCausal - e5f6f22cf77ec792']
+PREFLIGHT fincausal 4k_low_noverify KG coverage 0 / 967 backend api roles 2
+START fincausal selected 5 cached 0 pending 5
+BATCH fincausal saved 5 / 5 errors 0
+STATUS fincausal 5/967 {'api': 5} F1 75.0 API observed USD 0.00142
+ORIGINAL SOURCE VERIFIED: 143 files
+DOCRED LOCK VERIFIED: asym_16_8_4 {"alias":true,"caps":{"base":16384,"gap":8192,"verifier":4096},"effort":null,"gap":true,"kg":"historical","rounds":1,"verifier":true,"web":true}
+fincausal: 967 rows; ontology=fibocoreplus; KG verified {'num_docs': 24, 'num_triples': 24, 'num_nodes': 48, 'num_edges': 24}; KG-source ID overlap=24; 3 shot rows, 2 distinct IDs
+  examples: ['FinCausal - a39155e8dec741b9', 'FinCausal - a39155e8dec741b9', 'FinCausal - e5f6f22cf77ec792']
+PREFLIGHT fincausal 4k_low_noverify KG coverage 0 / 967 backend api roles 2
+START fincausal selected 967 cached 5 pending 962
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 48 / 48 errors 0
+BATCH fincausal saved 2 / 2 errors 0
+STATUS fincausal 967/967 {'api': 967} F1 96.8869 API observed USD 0.22824

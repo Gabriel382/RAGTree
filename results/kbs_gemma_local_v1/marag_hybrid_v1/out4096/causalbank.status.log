@@ -1,0 +1,5 @@
+ORIGINAL SOURCE VERIFIED: 143 files
+DOCRED LOCK VERIFIED: asym_16_8_4 {"alias":true,"caps":{"base":16384,"gap":8192,"verifier":4096},"effort":null,"gap":true,"kg":"historical","rounds":1,"verifier":true,"web":true}
+causalbank: 1080 rows; ontology=wordnetfull; KG verified {'num_docs': 20, 'num_triples': 2402, 'num_nodes': 173, 'num_edges': 2402}; KG-source ID overlap=20; 3 shot rows, 3 distinct IDs
+  examples: ['CausalBank - e324949663db4295', 'CausalBank - 1888564a59facd05', 'CausalBank - cf8297eed0ceeb3d']
+STATUS causalbank 1080/1080 {'api': 1080} F1 13.201 API observed USD 0.46128

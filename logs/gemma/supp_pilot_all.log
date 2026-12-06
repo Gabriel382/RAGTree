@@ -1,0 +1,190 @@
+ORIGINAL SOURCE VERIFIED: 131 files
+DESIGN: 51 conditions per dataset; 765 document-condition slots before deduplication; no paid API
+REPLICATION: historical retrieval and parsers, not repaired Gemma main methods
+eventstoryline population 443 eligible unique 244 selected 5 KG-source rows 10 shots 3
+eventstoryline pilot: no historical population manifest at this sample size
+docred_causal link audit: 998 required rows; 105926 non-evaluation/non-demo rows not requiring links
+docred_causal population 998 eligible unique 995 selected 5 KG-source rows 3053 shots 3
+docred_causal pilot: no historical population manifest at this sample size
+maven_ere population 3516 eligible unique 688 selected 5 KG-source rows 2828 shots 3
+maven_ere GPT-OSS POPULATION AND ARTIFACTS: MATCH
+LOCAL GEMMA VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768} thinking disabled; no paid API
+eventstoryline population 443 eligible unique 244 selected 5 KG-source rows 10 shots 3
+eventstoryline Preparing frozen native retrieval and prompts
+eventstoryline prepared 5 / 5
+eventstoryline slots 255 unique requests 179 cached 0 pending 179
+eventstoryline saved 48 / 179
+eventstoryline saved 96 / 179
+eventstoryline saved 144 / 179
+eventstoryline saved 179 / 179
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 27.451
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 27.451
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 27.451
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 7.4766
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 3.9216
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 32.5203
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 20, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 4.1667
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 36.6412
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 10.101
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 4.5977
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 10, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 25.9259
+eventstoryline {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+eventstoryline {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+eventstoryline {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 27.451
+eventstoryline {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 27.451
+eventstoryline {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 32.5203
+eventstoryline {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 32.5203
+eventstoryline {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 10.101
+eventstoryline {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 10.101
+eventstoryline {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 5.1282
+eventstoryline {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 5.1282
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 0.0
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 0.0
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 0.0
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 26.6667
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 27.1845
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 26.9231
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 5.0847
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 3.7383
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 6.1856
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 2.2989
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 4.5455
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 16.1616
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 5.4545
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 6.25
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 5.2632
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 0.0
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 0.0
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 27.451
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 6.8182
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 15.2381
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 32.5203
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 20.8
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 3.6697
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 10.101
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 21.8182
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 40.7407
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 5.1282
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 18.0328
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 5.2174
+docred_causal link audit: 998 required rows; 105926 non-evaluation/non-demo rows not requiring links
+docred_causal population 998 eligible unique 995 selected 5 KG-source rows 3053 shots 3
+docred_causal Preparing frozen native retrieval and prompts
+docred_causal prepared 5 / 5
+docred_causal slots 255 unique requests 186 cached 0 pending 186
+docred_causal saved 48 / 186
+docred_causal saved 96 / 186
+docred_causal saved 144 / 186
+docred_causal saved 186 / 186
+docred_causal {'stage': 'k', 'method': 'ograg', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 38.7097
+docred_causal {'stage': 'k', 'method': 'ograg', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 38.7097
+docred_causal {'stage': 'k', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 38.7097
+docred_causal {'stage': 'k', 'method': 'chunk_orag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 30.5085
+docred_causal {'stage': 'k', 'method': 'chunk_orag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 31.5789
+docred_causal {'stage': 'k', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 30.1205
+docred_causal {'stage': 'k', 'method': 'chunk_orag', 'k': 20, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 30.1205
+docred_causal {'stage': 'k', 'method': 'community_kgrag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 33.3333
+docred_causal {'stage': 'k', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 44.186
+docred_causal {'stage': 'k', 'method': 'community_kgrag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 37.6238
+docred_causal {'stage': 'k', 'method': 'community_kgrag', 'k': 10, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 39.604
+docred_causal {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+docred_causal {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+docred_causal {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 38.7097
+docred_causal {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 38.7097
+docred_causal {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 30.8642
+docred_causal {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 29.4479
+docred_causal {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 44.186
+docred_causal {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 44.186
+docred_causal {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 38.4
+docred_causal {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 41.2698
+docred_causal {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 0.0
+docred_causal {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 0.0
+docred_causal {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 0.0
+docred_causal {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 35.4839
+docred_causal {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 39.3701
+docred_causal {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 38.4
+docred_causal {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 24.1135
+docred_causal {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 34.6457
+docred_causal {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 29.8137
+docred_causal {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 39.1753
+docred_causal {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 34.4086
+docred_causal {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 34.0426
+docred_causal {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 33.0709
+docred_causal {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 39.6694
+docred_causal {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 27.4194
+docred_causal {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+docred_causal {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 0.0
+docred_causal {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 0.0
+docred_causal {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 38.7097
+docred_causal {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 34.1463
+docred_causal {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 40.3361
+docred_causal {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 30.1205
+docred_causal {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 33.1126
+docred_causal {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 30.7692
+docred_causal {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 44.186
+docred_causal {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 43.4783
+docred_causal {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 44.7059
+docred_causal {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 38.4
+docred_causal {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 43.2836
+docred_causal {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 38.4
+maven_ere population 3516 eligible unique 688 selected 5 KG-source rows 2828 shots 3
+maven_ere Preparing frozen native retrieval and prompts
+maven_ere prepared 5 / 5
+maven_ere slots 255 unique requests 173 cached 0 pending 173
+maven_ere saved 48 / 173
+maven_ere saved 96 / 173
+maven_ere saved 144 / 173
+maven_ere saved 173 / 173
+maven_ere {'stage': 'k', 'method': 'ograg', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'ograg', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'chunk_orag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'chunk_orag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'chunk_orag', 'k': 20, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'community_kgrag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'community_kgrag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'k', 'method': 'community_kgrag', 'k': 10, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 1.4706
+maven_ere {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 6.1538
+maven_ere {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 1.7544
+maven_ere {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 3.3333
+maven_ere {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 3.2787
+maven_ere {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 1.5873
+maven_ere {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 0.0
+maven_ere {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 1.0989
+maven_ere {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 0.0
+COMPLETE: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_supp_local_v1/n5_out4096

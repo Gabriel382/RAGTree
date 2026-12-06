@@ -27,7 +27,7 @@ datasets:
     causalbank:     data/preprocessed/causalbank.jsonl
     docred_causal:  data/preprocessed/docred_causal.jsonl
     eventstoryline: data/preprocessed/eventstoryline.jsonl
-    fincausal:      data/preprocessed/fincausal.jsonl
+    fincausal:      data/preprocessed/fincausal_kbs_unique.jsonl
     maven_ere:      data/preprocessed/maven_ere.jsonl
 
 rag:

@@ -1,0 +1,176 @@
+ORIGINAL SOURCE VERIFIED: 131 files
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768} no paid API
+PREFLIGHT eventstoryline: 443 docs; 3 shots ['EventStoryLine - 1_10ecbplus', 'EventStoryLine - 1_11ecbplus', 'EventStoryLine - 1_12ecbplus']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/owltime/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=5e35260c5c36; metadata verified (not original index content provenance)
+PREFLIGHT fincausal: 967 docs; 3 shots ['FinCausal - a39155e8dec741b9', 'FinCausal - a39155e8dec741b9', 'FinCausal - e5f6f22cf77ec792']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/fibocoreplus/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=ceb6e240dbb6; metadata verified (not original index content provenance)
+PREFLIGHT docred_causal: 998 docs; 3 shots ['DocRED - 39e574424a501d33', 'DocRED - 00788364adf6ddea', 'DocRED - a5bb5cc725208e81']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/docredontology/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=36863800a0d8; metadata verified (not original index content provenance)
+PREFLIGHT causalbank: 1080 docs; 3 shots ['CausalBank - e324949663db4295', 'CausalBank - 1888564a59facd05', 'CausalBank - cf8297eed0ceeb3d']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/wordnet/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=05764d42922d; metadata verified (not original index content provenance)
+PREFLIGHT maven_ere: 3516 docs; 3 shots ['MAVEN_ERE - 551c33b915b4eb70', 'MAVEN_ERE - 2002c29914e6d8b5', 'MAVEN_ERE - b9c7a237df1cee08']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/EventKG/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=5b25e82e8316; metadata verified (not original index content provenance)
+PREFLIGHT eventstoryline: 443 docs; 3 shots ['EventStoryLine - 1_10ecbplus', 'EventStoryLine - 1_11ecbplus', 'EventStoryLine - 1_12ecbplus']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/owltime/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=5e35260c5c36; metadata verified (not original index content provenance)
+eventstoryline: selected 443/443; top_k=12 max_ctx_chars=6000; /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/eventstoryline
+eventstoryline: cached=5 pending=438
+eventstoryline: cumulative 53/443; errors=0
+eventstoryline: cumulative 101/443; errors=0
+eventstoryline: cumulative 149/443; errors=0
+eventstoryline: cumulative 197/443; errors=0
+eventstoryline: cumulative 245/443; errors=0
+eventstoryline: cumulative 293/443; errors=0
+eventstoryline: cumulative 341/443; errors=0
+eventstoryline: cumulative 389/443; errors=0
+eventstoryline: cumulative 437/443; errors=0
+eventstoryline: cumulative 443/443; errors=0
+CHUNK_ORAG COMPLETE: eventstoryline {"precision": 0.2204840613931523, "recall": 0.0774896265560166, "f1": 0.11467608228431073} diagnostics {'native_json_valid': 438, 'native_json_invalid': 5, 'bare_json_valid': 41, 'truncated': 0, 'nonempty_context': 443, 'retrieved_chunks': 5316, 'context_chars': 1700546} /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/eventstoryline/eval_443/metrics.json
+PREFLIGHT fincausal: 967 docs; 3 shots ['FinCausal - a39155e8dec741b9', 'FinCausal - a39155e8dec741b9', 'FinCausal - e5f6f22cf77ec792']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/fibocoreplus/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=ceb6e240dbb6; metadata verified (not original index content provenance)
+fincausal: selected 967/967; top_k=12 max_ctx_chars=6000; /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/fincausal
+fincausal: cached=5 pending=962
+fincausal: cumulative 53/967; errors=0
+fincausal: cumulative 101/967; errors=0
+fincausal: cumulative 149/967; errors=0
+fincausal: cumulative 197/967; errors=0
+fincausal: cumulative 245/967; errors=0
+fincausal: cumulative 293/967; errors=0
+fincausal: cumulative 341/967; errors=0
+fincausal: cumulative 389/967; errors=0
+fincausal: cumulative 437/967; errors=0
+fincausal: cumulative 485/967; errors=0
+fincausal: cumulative 533/967; errors=0
+fincausal: cumulative 581/967; errors=0
+fincausal: cumulative 629/967; errors=0
+fincausal: cumulative 677/967; errors=0
+fincausal: cumulative 725/967; errors=0
+fincausal: cumulative 773/967; errors=0
+fincausal: cumulative 821/967; errors=0
+fincausal: cumulative 869/967; errors=0
+fincausal: cumulative 917/967; errors=0
+fincausal: cumulative 965/967; errors=0
+fincausal: cumulative 967/967; errors=0
+CHUNK_ORAG COMPLETE: fincausal {"precision": 0.983926521239954, "recall": 0.922497308934338, "f1": 0.9522222222222222} diagnostics {'native_json_valid': 967, 'native_json_invalid': 0, 'bare_json_valid': 966, 'truncated': 0, 'nonempty_context': 967, 'retrieved_chunks': 11604, 'context_chars': 4895066} /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/fincausal/eval_967/metrics.json
+PREFLIGHT docred_causal: 998 docs; 3 shots ['DocRED - 39e574424a501d33', 'DocRED - 00788364adf6ddea', 'DocRED - a5bb5cc725208e81']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/docredontology/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=36863800a0d8; metadata verified (not original index content provenance)
+docred_causal: selected 998/998; top_k=12 max_ctx_chars=6000; /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/docred_causal
+docred_causal: cached=5 pending=993
+docred_causal: cumulative 53/998; errors=0
+docred_causal: cumulative 101/998; errors=0
+docred_causal: cumulative 149/998; errors=0
+docred_causal: cumulative 197/998; errors=0
+docred_causal: cumulative 245/998; errors=0
+docred_causal: cumulative 293/998; errors=0
+docred_causal: cumulative 341/998; errors=0
+docred_causal: cumulative 389/998; errors=0
+docred_causal: cumulative 437/998; errors=0
+docred_causal: cumulative 485/998; errors=0
+docred_causal: cumulative 533/998; errors=0
+docred_causal: cumulative 581/998; errors=0
+docred_causal: cumulative 629/998; errors=0
+docred_causal: cumulative 677/998; errors=0
+docred_causal: cumulative 725/998; errors=0
+docred_causal: cumulative 773/998; errors=0
+docred_causal: cumulative 821/998; errors=0
+docred_causal: cumulative 869/998; errors=0
+docred_causal: cumulative 917/998; errors=0
+docred_causal: cumulative 965/998; errors=0
+docred_causal: cumulative 998/998; errors=0
+CHUNK_ORAG COMPLETE: docred_causal {"precision": 0.16098086012447937, "recall": 0.28024439918533606, "f1": 0.20449411484960173} diagnostics {'native_json_valid': 995, 'native_json_invalid': 3, 'bare_json_valid': 0, 'truncated': 2, 'nonempty_context': 998, 'retrieved_chunks': 11976, 'context_chars': 5543640} /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/docred_causal/eval_998/metrics.json
+PREFLIGHT causalbank: 1080 docs; 3 shots ['CausalBank - e324949663db4295', 'CausalBank - 1888564a59facd05', 'CausalBank - cf8297eed0ceeb3d']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/wordnet/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=05764d42922d; metadata verified (not original index content provenance)
+causalbank: selected 1080/1080; top_k=12 max_ctx_chars=6000; /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/causalbank
+causalbank: cached=5 pending=1075
+causalbank: cumulative 53/1080; errors=0
+causalbank: cumulative 101/1080; errors=0
+causalbank: cumulative 149/1080; errors=0
+causalbank: cumulative 197/1080; errors=0
+causalbank: cumulative 245/1080; errors=0
+causalbank: cumulative 293/1080; errors=0
+causalbank: cumulative 341/1080; errors=0
+causalbank: cumulative 389/1080; errors=0
+causalbank: cumulative 437/1080; errors=0
+causalbank: cumulative 485/1080; errors=0
+causalbank: cumulative 533/1080; errors=0
+causalbank: cumulative 581/1080; errors=0
+causalbank: cumulative 629/1080; errors=0
+causalbank: cumulative 677/1080; errors=0
+causalbank: cumulative 725/1080; errors=0
+causalbank: cumulative 773/1080; errors=0
+causalbank: cumulative 821/1080; errors=0
+causalbank: cumulative 869/1080; errors=0
+causalbank: cumulative 917/1080; errors=0
+causalbank: cumulative 965/1080; errors=0
+causalbank: cumulative 1013/1080; errors=0
+causalbank: cumulative 1061/1080; errors=0
+causalbank: cumulative 1080/1080; errors=0
+CHUNK_ORAG COMPLETE: causalbank {"precision": 0.6961206896551724, "recall": 0.007731434384537131, "f1": 0.015293017530153994} diagnostics {'native_json_valid': 1075, 'native_json_invalid': 5, 'bare_json_valid': 1016, 'truncated': 0, 'nonempty_context': 1080, 'retrieved_chunks': 12960, 'context_chars': 5680813} /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/causalbank/eval_1080/metrics.json
+PREFLIGHT maven_ere: 3516 docs; 3 shots ['MAVEN_ERE - 551c33b915b4eb70', 'MAVEN_ERE - 2002c29914e6d8b5', 'MAVEN_ERE - b9c7a237df1cee08']; index=/home/galencarmedeiro/git/postdoc/ragtree/data/indices/chunk_orag/EventKG/BAAI__bge-m3/hier_sizes=512-128_leaf=1_sha=5b25e82e8316; metadata verified (not original index content provenance)
+maven_ere: selected 3516/3516; top_k=12 max_ctx_chars=6000; /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/maven_ere
+maven_ere: cached=5 pending=3511
+maven_ere: cumulative 53/3516; errors=0
+maven_ere: cumulative 101/3516; errors=0
+maven_ere: cumulative 149/3516; errors=0
+maven_ere: cumulative 197/3516; errors=0
+maven_ere: cumulative 245/3516; errors=0
+maven_ere: cumulative 293/3516; errors=0
+maven_ere: cumulative 341/3516; errors=0
+maven_ere: cumulative 389/3516; errors=0
+maven_ere: cumulative 437/3516; errors=0
+maven_ere: cumulative 485/3516; errors=0
+maven_ere: cumulative 533/3516; errors=0
+maven_ere: cumulative 581/3516; errors=0
+maven_ere: cumulative 629/3516; errors=0
+maven_ere: cumulative 677/3516; errors=0
+maven_ere: cumulative 725/3516; errors=0
+maven_ere: cumulative 773/3516; errors=0
+maven_ere: cumulative 821/3516; errors=0
+maven_ere: cumulative 869/3516; errors=0
+maven_ere: cumulative 917/3516; errors=0
+maven_ere: cumulative 965/3516; errors=0
+maven_ere: cumulative 1013/3516; errors=0
+maven_ere: cumulative 1061/3516; errors=0
+maven_ere: cumulative 1109/3516; errors=0
+maven_ere: cumulative 1157/3516; errors=0
+maven_ere: cumulative 1205/3516; errors=0
+maven_ere: cumulative 1253/3516; errors=0
+maven_ere: cumulative 1301/3516; errors=0
+maven_ere: cumulative 1349/3516; errors=0
+maven_ere: cumulative 1397/3516; errors=0
+maven_ere: cumulative 1445/3516; errors=0
+maven_ere: cumulative 1493/3516; errors=0
+maven_ere: cumulative 1541/3516; errors=0
+maven_ere: cumulative 1589/3516; errors=0
+maven_ere: cumulative 1637/3516; errors=0
+maven_ere: cumulative 1685/3516; errors=0
+maven_ere: cumulative 1733/3516; errors=0
+maven_ere: cumulative 1781/3516; errors=0
+maven_ere: cumulative 1829/3516; errors=0
+maven_ere: cumulative 1877/3516; errors=0
+maven_ere: cumulative 1925/3516; errors=0
+maven_ere: cumulative 1973/3516; errors=0
+maven_ere: cumulative 2021/3516; errors=0
+maven_ere: cumulative 2069/3516; errors=0
+maven_ere: cumulative 2117/3516; errors=0
+maven_ere: cumulative 2165/3516; errors=0
+maven_ere: cumulative 2213/3516; errors=0
+maven_ere: cumulative 2261/3516; errors=0
+maven_ere: cumulative 2309/3516; errors=0
+maven_ere: cumulative 2357/3516; errors=0
+maven_ere: cumulative 2405/3516; errors=0
+maven_ere: cumulative 2453/3516; errors=0
+maven_ere: cumulative 2501/3516; errors=0
+maven_ere: cumulative 2549/3516; errors=0
+maven_ere: cumulative 2597/3516; errors=0
+maven_ere: cumulative 2645/3516; errors=0
+maven_ere: cumulative 2693/3516; errors=0
+maven_ere: cumulative 2741/3516; errors=0
+maven_ere: cumulative 2789/3516; errors=0
+maven_ere: cumulative 2837/3516; errors=0
+maven_ere: cumulative 2885/3516; errors=0
+maven_ere: cumulative 2933/3516; errors=0
+maven_ere: cumulative 2981/3516; errors=0
+maven_ere: cumulative 3029/3516; errors=0
+maven_ere: cumulative 3077/3516; errors=0
+maven_ere: cumulative 3125/3516; errors=0
+maven_ere: cumulative 3173/3516; errors=0
+maven_ere: cumulative 3221/3516; errors=0
+maven_ere: cumulative 3269/3516; errors=0
+maven_ere: cumulative 3317/3516; errors=0
+maven_ere: cumulative 3365/3516; errors=0
+maven_ere: cumulative 3413/3516; errors=0
+maven_ere: cumulative 3461/3516; errors=0
+maven_ere: cumulative 3509/3516; errors=0
+maven_ere: cumulative 3516/3516; errors=0
+CHUNK_ORAG COMPLETE: maven_ere {"precision": 0.12808251929776623, "recall": 0.04074846785760856, "f1": 0.06182711489951034} diagnostics {'native_json_valid': 3299, 'native_json_invalid': 217, 'bare_json_valid': 122, 'truncated': 149, 'nonempty_context': 3516, 'retrieved_chunks': 42192, 'context_chars': 21051867} /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/maven_ere/eval_3516/metrics.json

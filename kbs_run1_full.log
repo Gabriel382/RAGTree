@@ -1,0 +1,16 @@
+KBS PRIMARY CAMPAIGN
+Phases: {'main_gpt': 60, 'main_qwen': 60}
+Experiment cells: 120 / 120 (full main matrix)
+Model profile: OpenRouter; protocol: controlled_revision_v2
+Documents per cell: ALL
+Parallel cells: 3
+Shards per cell: 3
+Maximum concurrent subprocesses: 9
+Max terminal errors: 30
+No repeats, prompt variants, or sensitivity phases are selected.
+Checkpoint identity is inherited from the existing RAGTree engine.
+Session: cbcd57e6c981485fb3aee5c9634281ec
+[1/120] main_qwen baseline/maven_ere: orchestration_error 
+STOP: job-level failure. No new jobs will be scheduled.
+[2/120] main_gpt baseline/maven_ere: orchestration_error 
+STOP: job-level failure. No new jobs will be scheduled.

@@ -1,0 +1,2 @@
+[console_scripts]
+ragtree = ragtree.cli.main:app

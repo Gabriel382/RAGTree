@@ -1,0 +1,6 @@
+dataset,stage,successful_repeats,median_seconds,min_seconds,max_seconds,provenance
+eventstoryline,chunk,1,1354.9988306183368,1354.9988306183368,1354.9988306183368,"measured rebuild, not historical runtime"
+fincausal,chunk,1,1051.713121951092,1051.713121951092,1051.713121951092,"measured rebuild, not historical runtime"
+docred_causal,chunk,1,1416.8063165298663,1416.8063165298663,1416.8063165298663,"measured rebuild, not historical runtime"
+causalbank,chunk,1,542.7428641486913,542.7428641486913,542.7428641486913,"measured rebuild, not historical runtime"
+maven_ere,chunk,1,25.5950292609632,25.5950292609632,25.5950292609632,"measured rebuild, not historical runtime"

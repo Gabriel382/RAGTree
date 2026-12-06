@@ -1,0 +1,269 @@
+ORIGINAL SOURCE: VERIFIED (141 SHA-256-checked source files)
+INSTALLED SOURCE DRIFT (using isolated archive; installed files untouched):
+   configs/default.yaml
+   ragtree/processing/orchestrators/relations_runner.py
+   ragtree/processing/rag/base_strategy.py
+   ragtree/processing/rag/strategies/marag_relations.py
+   ragtree/services/llm/llm.py
+(*) ORIGINAL KG-RAG + 3 labeled examples / Gemma FP8 / local vLLM
+DATASET ORDER: eventstoryline (443) -> fincausal (967) -> docred_causal (998) -> causalbank (1080) -> maven_ere (3516)
+METHODS: community workers= 8 batch= 48
+3-shot extension retains the original method and exact notebook retrieval knobs.
+PREFLIGHT: verify ALL data, historical KGs, community indexes before any local call.
+  eventstoryline: HISTORICAL KG PASS: 10 gold-source docs, 147 edges, 119 nodes
+  eventstoryline: COMMUNITY index PASS: 27 communities, 147 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+  eventstoryline: EVAL=443, KG-source scored overlap=20, demos=3 (3 distinct IDs)
+  fincausal: HISTORICAL KG PASS: 24 gold-source docs, 24 edges, 48 nodes
+  fincausal: COMMUNITY index PASS: 24 communities, 24 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+  fincausal: EVAL=967, KG-source scored overlap=24, demos=3 (2 distinct IDs)
+  docred_causal: HISTORICAL KG PASS: 3053 gold-source docs, 38180 edges, 59493 nodes
+  docred_causal: COMMUNITY index PASS: 4580 communities, 38180 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+  docred_causal: EVAL=998, KG-source scored overlap=0, demos=3 (3 distinct IDs)
+  causalbank: HISTORICAL KG PASS: 20 gold-source docs, 2402 edges, 173 nodes
+  causalbank: COMMUNITY index PASS: 10 communities, 2402 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+  causalbank: EVAL=1080, KG-source scored overlap=20, demos=3 (3 distinct IDs)
+  maven_ere: HISTORICAL KG PASS: 2828 gold-source docs, 36316 edges, 67146 nodes
+  maven_ere: COMMUNITY index PASS: 8323 communities, 36316 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+  maven_ere: EVAL=3516, KG-source scored overlap=2828, demos=3 (3 distinct IDs)
+PREFLIGHT ALL PASS. Installed repo, KGs, indexes remain untouched.
+  eventstoryline: COMMUNITY index PASS: 27 communities, 147 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+
+[eventstoryline / community] original notebook score population=443/443, 3 shots=3, distinct demo IDs=3, KG overlap=20, cached=5, pending=438
+  output: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/eventstoryline/community/local_gemma_generation
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796264659, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-809366f2c9822a25', 'object': 'model_permission', 'created': 1796264659, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00005-4e44d33cb8584887
+  eventstoryline/community: wave 1 saved 48/48 errors=0 pending=389
+  eventstoryline/community: wave 2 saved 48/48 errors=0 pending=341
+  eventstoryline/community: wave 3 saved 48/48 errors=0 pending=293
+  eventstoryline/community: wave 4 saved 48/48 errors=0 pending=245
+  eventstoryline/community: wave 5 saved 48/48 errors=0 pending=197
+  eventstoryline/community: wave 6 saved 48/48 errors=0 pending=149
+  eventstoryline/community: wave 7 saved 48/48 errors=0 pending=101
+  eventstoryline/community: wave 8 saved 48/48 errors=0 pending=53
+  eventstoryline/community: wave 9 saved 48/48 errors=0 pending=5
+  eventstoryline/community: wave 10 saved 5/5 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 443, "docs_with_entities": 443, "nonempty_context": 443, "retrieved_items": 1329, "native_json_valid": 435, "native_json_invalid": 8, "truncated": 3, "bare_json_valid": 44, "outside_source_and_demos": 423, "outside_source_and_demos_nonempty": 423}
+
+=== FINISHED eventstoryline / COMMUNITY: 443/443 docs; MICRO-F1=12.5763% ===
+  TP=804 FP=2342 FN=8836; empty=0; truncated=3
+  F1 EXCLUDING KG-source and demonstration docs: 11.1508% (423 docs)
+  historical community: 7.99% (different 3-shot/model protocol)
+  report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/eventstoryline/community/local_gemma_generation/comparison.json
+  SUMMARY UPDATED: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/summary_all_completed.json
+##### DATASET COMPLETE: eventstoryline #####
+  community: F1=12.5763%
+  fincausal: COMMUNITY index PASS: 24 communities, 24 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+
+[fincausal / community] original notebook score population=967/967, 3 shots=3, distinct demo IDs=2, KG overlap=24, cached=5, pending=962
+  output: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/fincausal/community/local_gemma_generation
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796265781, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-9b2756ebe43fe367', 'object': 'model_permission', 'created': 1796265781, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00005-33f30bf85d17abc9
+  fincausal/community: wave 1 saved 48/48 errors=0 pending=913
+  fincausal/community: wave 2 saved 48/48 errors=0 pending=865
+  fincausal/community: wave 3 saved 48/48 errors=0 pending=817
+  fincausal/community: wave 4 saved 48/48 errors=0 pending=769
+  fincausal/community: wave 5 saved 48/48 errors=0 pending=721
+  fincausal/community: wave 6 saved 48/48 errors=0 pending=673
+  fincausal/community: wave 7 saved 48/48 errors=0 pending=625
+  fincausal/community: wave 8 saved 48/48 errors=0 pending=577
+  fincausal/community: wave 9 saved 48/48 errors=0 pending=529
+  fincausal/community: wave 10 saved 48/48 errors=0 pending=481
+  fincausal/community: wave 11 saved 48/48 errors=0 pending=433
+  fincausal/community: wave 12 saved 48/48 errors=0 pending=385
+  fincausal/community: wave 13 saved 48/48 errors=0 pending=337
+  fincausal/community: wave 14 saved 48/48 errors=0 pending=289
+  fincausal/community: wave 15 saved 48/48 errors=0 pending=241
+  fincausal/community: wave 16 saved 48/48 errors=0 pending=193
+  fincausal/community: wave 17 saved 48/48 errors=0 pending=145
+  fincausal/community: wave 18 saved 48/48 errors=0 pending=97
+  fincausal/community: wave 19 saved 48/48 errors=0 pending=49
+  fincausal/community: wave 20 saved 48/48 errors=0 pending=1
+  fincausal/community: wave 21 saved 1/1 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 967, "docs_with_entities": 956, "nonempty_context": 967, "retrieved_items": 2901, "native_json_valid": 967, "native_json_invalid": 0, "truncated": 0, "outside_source_and_demos": 943, "outside_source_and_demos_nonempty": 943, "bare_json_valid": 964}
+
+=== FINISHED fincausal / COMMUNITY: 967/967 docs; MICRO-F1=95.0140% ===
+  TP=848 FP=8 FN=81; empty=0; truncated=0
+  F1 EXCLUDING KG-source and demonstration docs: 94.9971% (943 docs)
+  historical community: 97.98% (different 3-shot/model protocol)
+  report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/fincausal/community/local_gemma_generation/comparison.json
+  SUMMARY UPDATED: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/summary_all_completed.json
+##### DATASET COMPLETE: fincausal #####
+  community: F1=95.0140%
+  docred_causal: COMMUNITY index PASS: 4580 communities, 38180 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+
+[docred_causal / community] original notebook score population=998/998, 3 shots=3, distinct demo IDs=3, KG overlap=0, cached=5, pending=993
+  output: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/docred_causal/community/local_gemma_generation
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796266023, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-a53ec95c6c91e5e6', 'object': 'model_permission', 'created': 1796266023, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00005-00bbef3a9e2cc2fd
+  docred_causal/community: wave 1 saved 48/48 errors=0 pending=944
+  docred_causal/community: wave 2 saved 48/48 errors=0 pending=896
+  docred_causal/community: wave 3 saved 48/48 errors=0 pending=848
+  docred_causal/community: wave 4 saved 48/48 errors=0 pending=800
+  docred_causal/community: wave 5 saved 48/48 errors=0 pending=752
+  docred_causal/community: wave 6 saved 48/48 errors=0 pending=704
+  docred_causal/community: wave 7 saved 48/48 errors=0 pending=656
+  docred_causal/community: wave 8 saved 48/48 errors=0 pending=608
+  docred_causal/community: wave 9 saved 48/48 errors=0 pending=560
+  docred_causal/community: wave 10 saved 48/48 errors=0 pending=512
+  docred_causal/community: wave 11 saved 48/48 errors=0 pending=464
+  docred_causal/community: wave 12 saved 48/48 errors=0 pending=416
+  docred_causal/community: wave 13 saved 48/48 errors=0 pending=368
+  docred_causal/community: wave 14 saved 48/48 errors=0 pending=320
+  docred_causal/community: wave 15 saved 48/48 errors=0 pending=272
+  docred_causal/community: wave 16 saved 48/48 errors=0 pending=224
+  docred_causal/community: wave 17 saved 48/48 errors=0 pending=176
+  docred_causal/community: wave 18 saved 48/48 errors=0 pending=128
+  docred_causal/community: wave 19 saved 48/48 errors=0 pending=80
+  docred_causal/community: wave 20 saved 48/48 errors=0 pending=32
+  docred_causal/community: wave 21 saved 32/32 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 998, "docs_with_entities": 998, "nonempty_context": 998, "retrieved_items": 2994, "native_json_valid": 957, "native_json_invalid": 41, "truncated": 6, "outside_source_and_demos": 995, "outside_source_and_demos_nonempty": 995, "bare_json_valid": 60}
+
+=== FINISHED docred_causal / COMMUNITY: 998/998 docs; MICRO-F1=10.7225% ===
+  TP=866 FP=3012 FN=11409; empty=0; truncated=6
+  F1 EXCLUDING KG-source and demonstration docs: 10.7765% (995 docs)
+  historical community: 0.81% (different 3-shot/model protocol)
+  report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/docred_causal/community/local_gemma_generation/comparison.json
+  SUMMARY UPDATED: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/summary_all_completed.json
+##### DATASET COMPLETE: docred_causal #####
+  community: F1=10.7225%
+  causalbank: COMMUNITY index PASS: 10 communities, 2402 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+
+[causalbank / community] original notebook score population=1080/1080, 3 shots=3, distinct demo IDs=3, KG overlap=20, cached=5, pending=1075
+  output: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/causalbank/community/local_gemma_generation
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796268281, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-a1ea0893750f044e', 'object': 'model_permission', 'created': 1796268281, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00005-f4a62909c1cdaf8f
+  causalbank/community: wave 1 saved 48/48 errors=0 pending=1026
+  causalbank/community: wave 2 saved 48/48 errors=0 pending=978
+  causalbank/community: wave 3 saved 48/48 errors=0 pending=930
+  causalbank/community: wave 4 saved 48/48 errors=0 pending=882
+  causalbank/community: wave 5 saved 48/48 errors=0 pending=834
+  causalbank/community: wave 6 saved 48/48 errors=0 pending=786
+  causalbank/community: wave 7 saved 48/48 errors=0 pending=738
+  causalbank/community: wave 8 saved 48/48 errors=0 pending=690
+  causalbank/community: wave 9 saved 48/48 errors=0 pending=642
+  causalbank/community: wave 10 saved 48/48 errors=0 pending=594
+  causalbank/community: wave 11 saved 48/48 errors=0 pending=546
+  causalbank/community: wave 12 saved 48/48 errors=0 pending=498
+  causalbank/community: wave 13 saved 48/48 errors=0 pending=450
+  causalbank/community: wave 14 saved 48/48 errors=0 pending=402
+  causalbank/community: wave 15 saved 48/48 errors=0 pending=354
+  causalbank/community: wave 16 saved 48/48 errors=0 pending=306
+  causalbank/community: wave 17 saved 48/48 errors=0 pending=258
+  causalbank/community: wave 18 saved 48/48 errors=0 pending=210
+  causalbank/community: wave 19 saved 48/48 errors=0 pending=162
+  causalbank/community: wave 20 saved 48/48 errors=0 pending=114
+  causalbank/community: wave 21 saved 48/48 errors=0 pending=66
+  causalbank/community: wave 22 saved 48/48 errors=0 pending=18
+  causalbank/community: wave 23 saved 18/18 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 1080, "docs_with_entities": 1080, "nonempty_context": 1080, "retrieved_items": 3240, "native_json_valid": 1022, "native_json_invalid": 58, "truncated": 41, "bare_json_valid": 681, "outside_source_and_demos": 1060, "outside_source_and_demos_nonempty": 1060}
+
+=== FINISHED causalbank / COMMUNITY: 1080/1080 docs; MICRO-F1=6.1203% ===
+  TP=5317 FP=1323 FN=161793; empty=0; truncated=41
+  F1 EXCLUDING KG-source and demonstration docs: 5.7546% (1060 docs)
+  historical community: 0.87% (different 3-shot/model protocol)
+  report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/causalbank/community/local_gemma_generation/comparison.json
+  SUMMARY UPDATED: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/summary_all_completed.json
+##### DATASET COMPLETE: causalbank #####
+  community: F1=6.1203%
+  maven_ere: COMMUNITY index PASS: 8323 communities, 36316 sentences; original BAAI/bge-m3; sentence_FAISS=False
+    INDEX PROVENANCE LIMIT: original meta.json contains KG path but no KG content hash; the current index construction cannot be cryptographically proven.
+
+[maven_ere / community] original notebook score population=3516/3516, 3 shots=3, distinct demo IDs=3, KG overlap=2828, cached=5, pending=3511
+  output: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/maven_ere/community/local_gemma_generation
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796272355, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-8d8889536700ce0e', 'object': 'model_permission', 'created': 1796272355, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00005-4051f5175d8ecb42
+  maven_ere/community: wave 1 saved 48/48 errors=0 pending=3462
+  maven_ere/community: wave 2 saved 48/48 errors=0 pending=3414
+  maven_ere/community: wave 3 saved 48/48 errors=0 pending=3366
+  maven_ere/community: wave 4 saved 48/48 errors=0 pending=3318
+  maven_ere/community: wave 5 saved 48/48 errors=0 pending=3270
+  maven_ere/community: wave 6 saved 48/48 errors=0 pending=3222
+  maven_ere/community: wave 7 saved 48/48 errors=0 pending=3174
+  maven_ere/community: wave 8 saved 48/48 errors=0 pending=3126
+  maven_ere/community: wave 9 saved 48/48 errors=0 pending=3078
+  maven_ere/community: wave 10 saved 48/48 errors=0 pending=3030
+  maven_ere/community: wave 11 saved 48/48 errors=0 pending=2982
+  maven_ere/community: wave 12 saved 48/48 errors=0 pending=2934
+  maven_ere/community: wave 13 saved 48/48 errors=0 pending=2886
+  maven_ere/community: wave 14 saved 48/48 errors=0 pending=2838
+  maven_ere/community: wave 15 saved 48/48 errors=0 pending=2790
+  maven_ere/community: wave 16 saved 48/48 errors=0 pending=2742
+  maven_ere/community: wave 17 saved 48/48 errors=0 pending=2694
+  maven_ere/community: wave 18 saved 48/48 errors=0 pending=2646
+  maven_ere/community: wave 19 saved 48/48 errors=0 pending=2598
+  maven_ere/community: wave 20 saved 48/48 errors=0 pending=2550
+  maven_ere/community: wave 21 saved 48/48 errors=0 pending=2502
+  maven_ere/community: wave 22 saved 48/48 errors=0 pending=2454
+  maven_ere/community: wave 23 saved 48/48 errors=0 pending=2406
+  maven_ere/community: wave 24 saved 48/48 errors=0 pending=2358
+  maven_ere/community: wave 25 saved 48/48 errors=0 pending=2310
+  maven_ere/community: wave 26 saved 48/48 errors=0 pending=2262
+  maven_ere/community: wave 27 saved 48/48 errors=0 pending=2214
+  maven_ere/community: wave 28 saved 48/48 errors=0 pending=2166
+  maven_ere/community: wave 29 saved 48/48 errors=0 pending=2118
+  maven_ere/community: wave 30 saved 48/48 errors=0 pending=2070
+  maven_ere/community: wave 31 saved 48/48 errors=0 pending=2022
+  maven_ere/community: wave 32 saved 48/48 errors=0 pending=1974
+  maven_ere/community: wave 33 saved 48/48 errors=0 pending=1926
+  maven_ere/community: wave 34 saved 48/48 errors=0 pending=1878
+  maven_ere/community: wave 35 saved 48/48 errors=0 pending=1830
+  maven_ere/community: wave 36 saved 48/48 errors=0 pending=1782
+  maven_ere/community: wave 37 saved 48/48 errors=0 pending=1734
+  maven_ere/community: wave 38 saved 48/48 errors=0 pending=1686
+  maven_ere/community: wave 39 saved 48/48 errors=0 pending=1638
+  maven_ere/community: wave 40 saved 48/48 errors=0 pending=1590
+  maven_ere/community: wave 41 saved 48/48 errors=0 pending=1542
+  maven_ere/community: wave 42 saved 48/48 errors=0 pending=1494
+  maven_ere/community: wave 43 saved 48/48 errors=0 pending=1446
+  maven_ere/community: wave 44 saved 48/48 errors=0 pending=1398
+  maven_ere/community: wave 45 saved 48/48 errors=0 pending=1350
+  maven_ere/community: wave 46 saved 48/48 errors=0 pending=1302
+  maven_ere/community: wave 47 saved 48/48 errors=0 pending=1254
+  maven_ere/community: wave 48 saved 48/48 errors=0 pending=1206
+  maven_ere/community: wave 49 saved 48/48 errors=0 pending=1158
+  maven_ere/community: wave 50 saved 48/48 errors=0 pending=1110
+  maven_ere/community: wave 51 saved 48/48 errors=0 pending=1062
+  maven_ere/community: wave 52 saved 48/48 errors=0 pending=1014
+  maven_ere/community: wave 53 saved 48/48 errors=0 pending=966
+  maven_ere/community: wave 54 saved 48/48 errors=0 pending=918
+  maven_ere/community: wave 55 saved 48/48 errors=0 pending=870
+  maven_ere/community: wave 56 saved 48/48 errors=0 pending=822
+  maven_ere/community: wave 57 saved 48/48 errors=0 pending=774
+  maven_ere/community: wave 58 saved 48/48 errors=0 pending=726
+  maven_ere/community: wave 59 saved 48/48 errors=0 pending=678
+  maven_ere/community: wave 60 saved 48/48 errors=0 pending=630
+  maven_ere/community: wave 61 saved 48/48 errors=0 pending=582
+  maven_ere/community: wave 62 saved 48/48 errors=0 pending=534
+  maven_ere/community: wave 63 saved 48/48 errors=0 pending=486
+  maven_ere/community: wave 64 saved 48/48 errors=0 pending=438
+  maven_ere/community: wave 65 saved 48/48 errors=0 pending=390
+  maven_ere/community: wave 66 saved 48/48 errors=0 pending=342
+  maven_ere/community: wave 67 saved 48/48 errors=0 pending=294
+  maven_ere/community: wave 68 saved 48/48 errors=0 pending=246
+  maven_ere/community: wave 69 saved 48/48 errors=0 pending=198
+  maven_ere/community: wave 70 saved 48/48 errors=0 pending=150
+  maven_ere/community: wave 71 saved 48/48 errors=0 pending=102
+  maven_ere/community: wave 72 saved 48/48 errors=0 pending=54
+  maven_ere/community: wave 73 saved 48/48 errors=0 pending=6
+  maven_ere/community: wave 74 saved 6/6 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 3516, "docs_with_entities": 3516, "nonempty_context": 3516, "retrieved_items": 10548, "native_json_valid": 3395, "native_json_invalid": 121, "truncated": 86, "bare_json_valid": 65, "outside_source_and_demos": 688, "outside_source_and_demos_nonempty": 688}
+
+=== FINISHED maven_ere / COMMUNITY: 3516/3516 docs; MICRO-F1=3.7428% ===
+  TP=1006 FP=6737 FN=45008; empty=0; truncated=86
+  F1 EXCLUDING KG-source and demonstration docs: 3.2983% (688 docs)
+  historical community: 6.38% (different 3-shot/model protocol)
+  report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/maven_ere/community/local_gemma_generation/comparison.json
+  SUMMARY UPDATED: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/community_3shot_native/out4096/summary_all_completed.json
+##### DATASET COMPLETE: maven_ere #####
+  community: F1=3.7428%
+
+ALL COMPLETED EXPERIMENTS: 5 / 5

@@ -1,0 +1,6 @@
+[communitykgrag] Building graph + Louvain communities...
+[communitykgrag] Embedding nodes on device=cpu ...
+Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  1.31it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  2.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  2.22it/s]
+[communitykgrag] built at: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_index_build_20261205/fincausal/community/rep1/index/fincausal
+  nodes=48 edges=24 sentences=24 communities=24
+  community index: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_index_build_20261205/fincausal/community/rep1/index/fincausal/faiss.community.index

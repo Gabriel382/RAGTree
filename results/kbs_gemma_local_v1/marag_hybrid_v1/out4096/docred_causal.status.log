@@ -1,0 +1,3 @@
+ORIGINAL SOURCE VERIFIED: 143 files
+DOCRED LOCK VERIFIED: asym_16_8_4 {"alias":true,"caps":{"base":16384,"gap":8192,"verifier":4096},"effort":null,"gap":true,"kg":"historical","rounds":1,"verifier":true,"web":true}
+STATUS docred_causal 998/998 {'api': 998} F1 39.4333 API observed USD 1.69078

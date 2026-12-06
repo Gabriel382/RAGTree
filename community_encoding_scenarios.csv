@@ -1,0 +1,6 @@
+dataset,kg_source_records,kg_nodes,kg_edges,community_count,encoding_seconds_at_assumed_100_nodes_per_s,encoding_seconds_at_assumed_50_nodes_per_s,encoding_seconds_at_assumed_10_nodes_per_s,provenance
+eventstoryline,10,119,147,27,1.19,2.38,11.9,"Hypothetical node-encoding component only; throughput not measured; excludes startup, graph partition, index writing and any additional encoding"
+fincausal,24,48,24,24,0.48,0.96,4.8,"Hypothetical node-encoding component only; throughput not measured; excludes startup, graph partition, index writing and any additional encoding"
+docred_causal,3053,59493,38180,4580,594.93,1189.86,5949.3,"Hypothetical node-encoding component only; throughput not measured; excludes startup, graph partition, index writing and any additional encoding"
+causalbank,20,173,2402,10,1.73,3.46,17.3,"Hypothetical node-encoding component only; throughput not measured; excludes startup, graph partition, index writing and any additional encoding"
+maven_ere,2828,67146,36316,8323,671.46,1342.92,6714.6,"Hypothetical node-encoding component only; throughput not measured; excludes startup, graph partition, index writing and any additional encoding"

@@ -1,0 +1,366 @@
+HISTORICAL MODEL VALIDATION PRESERVED: raise RuntimeError('Unexpected historical model')
+LOCAL MODEL VERIFIED {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768}
+ORIGINAL LAUNCHER SHA256 b84a9c434b345c8e023bc34476381d5b1c09608365383b4e48fbe5690a84e136 
+LOCAL OUTPUT /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096 
+Generation: temperature=0, max_tokens=4096, thinking disabled; no paid API. Historical retrieval unchanged.
+ORIGINAL SOURCE VERIFIED: 132 files
+eventstoryline: 443 rows (all); 3 shot rows, 3 distinct IDs: ['EventStoryLine - 1_10ecbplus', 'EventStoryLine - 1_11ecbplus', 'EventStoryLine - 1_12ecbplus']
+  ARAG ontology=owltime, linked rows=443/443; KG verified={'num_docs': 10, 'num_triples': 147, 'num_nodes': 119, 'num_edges': 147}; usable KG rows=0/443; KG-source overlap=20
+fincausal: 967 rows (all); 3 shot rows, 3 distinct IDs: ['FinCausal - bfdb8bd54bcc5044', 'FinCausal - 200b5625f68ac00e', 'FinCausal - 4e4564e94c5e2680']
+  ARAG ontology=fibocoreplus, linked rows=967/967; KG verified={'num_docs': 24, 'num_triples': 24, 'num_nodes': 48, 'num_edges': 24}; usable KG rows=0/967; KG-source overlap=24
+docred_causal: 998 rows (dev); 3 shot rows, 3 distinct IDs: ['DocRED - e37288ca6012859f', 'DocRED - 72971f0f36693b3a', 'DocRED - 0af496a208c087f2']
+  ARAG ontology=docredontology, linked rows=998/998; KG verified={'num_docs': 3053, 'num_triples': 38180, 'num_nodes': 59493, 'num_edges': 38180}; usable KG rows=0/998; KG-source overlap=0
+causalbank: 1080 rows (all); 3 shot rows, 3 distinct IDs: ['CausalBank - e324949663db4295', 'CausalBank - 1888564a59facd05', 'CausalBank - cf8297eed0ceeb3d']
+  ARAG ontology=wordnetfull, linked rows=1080/1080; KG verified={'num_docs': 20, 'num_triples': 2402, 'num_nodes': 173, 'num_edges': 2402}; usable KG rows=0/1080; KG-source overlap=20
+maven_ere: 3516 rows (all); 3 shot rows, 3 distinct IDs: ['MAVEN_ERE - 2002c29914e6d8b5', 'MAVEN_ERE - b9c7a237df1cee08', 'MAVEN_ERE - 551c33b915b4eb70']
+  ARAG ontology=EventKG, linked rows=3516/3516; KG verified={'num_docs': 2828, 'num_triples': 36316, 'num_nodes': 67146, 'num_edges': 36316}; usable KG rows=0/3516; KG-source overlap=2828
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+PREFLIGHT ALL PASS: 10 experiments. No existing results changed.
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[eventstoryline/simple] cached=5 pending=438
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=48/48 errors=0
+[eventstoryline/simple] saved=6/6 errors=0
+=== FINISHED eventstoryline/simple: 443/443 MICRO-F1=10.8438% P=18.1112% R=7.7386% TP=746 FP=3373 FN=8894 ===
+  usage: {"completion_tokens":312532,"cost":0.0,"prompt_tokens":2803432,"total_tokens":3115964} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":443,"parse_failed":8,"retry_attempts":0,"truncated":5,"usage_missing":0} providers: {"local-vllm":443} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/eventstoryline/simple/eval_443/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[fincausal/simple] cached=5 pending=962
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=48/48 errors=0
+[fincausal/simple] saved=2/2 errors=0
+=== FINISHED fincausal/simple: 967/967 MICRO-F1=89.3887% P=96.2733% R=83.4230% TP=775 FP=30 FN=154 ===
+  usage: {"completion_tokens":35548,"cost":0.0,"prompt_tokens":774304,"total_tokens":809852} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":967,"parse_failed":1,"retry_attempts":0,"truncated":0,"usage_missing":0} providers: {"local-vllm":967} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/fincausal/simple/eval_967/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[docred_causal/simple] cached=5 pending=993
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=48/48 errors=0
+[docred_causal/simple] saved=33/33 errors=0
+=== FINISHED docred_causal/simple: 998/998 MICRO-F1=19.0772% P=27.8735% R=14.5010% TP=1780 FP=4606 FN=10495 ===
+  usage: {"completion_tokens":601013,"cost":0.0,"prompt_tokens":4634709,"total_tokens":5235722} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":998,"parse_failed":146,"retry_attempts":0,"truncated":5,"usage_missing":0} providers: {"local-vllm":998} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/docred_causal/simple/eval_998/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[causalbank/simple] cached=5 pending=1075
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=48/48 errors=0
+[causalbank/simple] saved=19/19 errors=0
+=== FINISHED causalbank/simple: 1080/1080 MICRO-F1=5.4438% P=80.8485% R=2.8167% TP=4707 FP=1115 FN=162403 ===
+  usage: {"completion_tokens":671528,"cost":0.0,"prompt_tokens":15012100,"total_tokens":15683628} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":1080,"parse_failed":161,"retry_attempts":0,"truncated":65,"usage_missing":0} providers: {"local-vllm":1080} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/causalbank/simple/eval_1080/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[maven_ere/simple] cached=5 pending=3511
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=48/48 errors=0
+[maven_ere/simple] saved=7/7 errors=0
+=== FINISHED maven_ere/simple: 3516/3516 MICRO-F1=6.9228% P=13.3193% R=4.6768% TP=2152 FP=14005 FN=43862 ===
+  usage: {"completion_tokens":1894313,"cost":0.0,"prompt_tokens":31077290,"total_tokens":32971603} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":3516,"parse_failed":226,"retry_attempts":0,"truncated":149,"usage_missing":0} providers: {"local-vllm":3516} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/maven_ere/simple/eval_3516/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[eventstoryline/arag] cached=5 pending=438
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=48/48 errors=0
+[eventstoryline/arag] saved=6/6 errors=0
+=== FINISHED eventstoryline/arag: 443/443 MICRO-F1=12.6800% P=21.7271% R=8.9523% TP=863 FP=3109 FN=8777 ===
+  usage: {"completion_tokens":333389,"cost":0.0,"prompt_tokens":4020862,"total_tokens":4354251} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":443,"parse_failed":14,"retry_attempts":0,"truncated":12,"usage_missing":0} providers: {"local-vllm":443} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/eventstoryline/arag/eval_443/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[fincausal/arag] cached=5 pending=962
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=48/48 errors=0
+[fincausal/arag] saved=2/2 errors=0
+=== FINISHED fincausal/arag: 967/967 MICRO-F1=81.0914% P=98.7635% R=68.7836% TP=639 FP=8 FN=290 ===
+  usage: {"completion_tokens":30088,"cost":0.0,"prompt_tokens":1443511,"total_tokens":1473599} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":967,"parse_failed":2,"retry_attempts":0,"truncated":0,"usage_missing":0} providers: {"local-vllm":967} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/fincausal/arag/eval_967/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[docred_causal/arag] cached=5 pending=993
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=48/48 errors=0
+[docred_causal/arag] saved=33/33 errors=0
+=== FINISHED docred_causal/arag: 998/998 MICRO-F1=22.3600% P=25.8811% R=19.6823% TP=2416 FP=6919 FN=9859 ===
+  usage: {"completion_tokens":580551,"cost":0.0,"prompt_tokens":9691994,"total_tokens":10272545} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":998,"parse_failed":44,"retry_attempts":0,"truncated":3,"usage_missing":0} providers: {"local-vllm":998} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/docred_causal/arag/eval_998/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[causalbank/arag] cached=5 pending=1075
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=48/48 errors=0
+[causalbank/arag] saved=19/19 errors=0
+=== FINISHED causalbank/arag: 1080/1080 MICRO-F1=5.5187% P=76.7983% R=2.8622% TP=4783 FP=1445 FN=162327 ===
+  usage: {"completion_tokens":522470,"cost":0.0,"prompt_tokens":16083119,"total_tokens":16605589} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":1080,"parse_failed":109,"retry_attempts":0,"truncated":39,"usage_missing":0} providers: {"local-vllm":1080} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/causalbank/arag/eval_1080/metrics.json
+LOCAL RUN MODEL CONSTANTS: ['MODEL']
+[maven_ere/arag] cached=5 pending=3511
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=48/48 errors=0
+[maven_ere/arag] saved=7/7 errors=0
+=== FINISHED maven_ere/arag: 3516/3516 MICRO-F1=6.6678% P=14.0796% R=4.3682% TP=2010 FP=12266 FN=44004 ===
+  usage: {"completion_tokens":1677612,"cost":0.0,"prompt_tokens":41573138,"total_tokens":43250750} diagnostics: {"cost_missing":0,"empty":0,"llm_calls":3516,"parse_failed":196,"retry_attempts":0,"truncated":141,"usage_missing":0} providers: {"local-vllm":3516} report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/maven_ere/arag/eval_3516/metrics.json
+ALL REQUESTED EXPERIMENTS COMPLETE: 10; cumulative summary entries=10; /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/summary_all_completed.json

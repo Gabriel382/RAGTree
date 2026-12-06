@@ -1,0 +1,16 @@
+dataset,stage,successful_repeats,median_seconds,min_seconds,max_seconds,provenance
+eventstoryline,kg,1,0.0024893400259315968,0.0024893400259315968,0.0024893400259315968,"measured rebuild, not historical runtime"
+eventstoryline,chunk,0,,,,unavailable
+eventstoryline,community,1,5.92626127274707,5.92626127274707,5.92626127274707,"measured rebuild, not historical runtime"
+fincausal,kg,1,0.00741639593616128,0.00741639593616128,0.00741639593616128,"measured rebuild, not historical runtime"
+fincausal,chunk,0,,,,unavailable
+fincausal,community,1,6.017942450009286,6.017942450009286,6.017942450009286,"measured rebuild, not historical runtime"
+docred_causal,kg,1,5.380061394069344,5.380061394069344,5.380061394069344,"measured rebuild, not historical runtime"
+docred_causal,chunk,0,,,,unavailable
+docred_causal,community,1,207.76265610335395,207.76265610335395,207.76265610335395,"measured rebuild, not historical runtime"
+causalbank,kg,1,0.04806266399100423,0.04806266399100423,0.04806266399100423,"measured rebuild, not historical runtime"
+causalbank,chunk,0,,,,unavailable
+causalbank,community,1,5.646805176977068,5.646805176977068,5.646805176977068,"measured rebuild, not historical runtime"
+maven_ere,kg,1,1.6086021987721324,1.6086021987721324,1.6086021987721324,"measured rebuild, not historical runtime"
+maven_ere,chunk,0,,,,unavailable
+maven_ere,community,1,184.94493383681402,184.94493383681402,184.94493383681402,"measured rebuild, not historical runtime"

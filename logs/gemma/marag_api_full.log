@@ -1,0 +1,13 @@
+KEY LIMIT REMAINING USD: None KEY USAGE USD: 146.656000273
+CAMPAIGN api datasets ['eventstoryline', 'fincausal', 'docred_causal', 'causalbank', 'maven_ere'] max parallel documents 30
+DATASET EXIT fincausal 0
+DATASET EXIT eventstoryline 0
+DATASET EXIT docred_causal 0
+DATASET EXIT causalbank 0
+DATASET EXIT maven_ere 0
+eventstoryline 443 / 443 backends {'api': 443} F1 8.2672
+fincausal 967 / 967 backends {'api': 967} F1 96.8869
+docred_causal 998 / 998 backends {'api': 998} F1 39.4333
+causalbank 1080 / 1080 backends {'api': 1080} F1 13.201
+maven_ere 3516 / 3516 backends {'api': 3516} F1 6.7142
+TOTAL 7004 / 7004 observed API USD 7.1099

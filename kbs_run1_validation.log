@@ -1,0 +1,141 @@
+KBS PRIMARY CAMPAIGN
+Phases: {'main_gpt': 60, 'main_qwen': 60}
+Experiment cells: 120 / 120 (full main matrix)
+Model profile: OpenRouter; protocol: controlled_revision_v2
+Documents per cell: 1
+Parallel cells: 3
+Shards per cell: 3
+Maximum concurrent subprocesses: 9
+Max terminal errors: 3
+No repeats, prompt variants, or sensitivity phases are selected.
+Checkpoint identity is inherited from the existing RAGTree engine.
+Session: e8b0ac18472143f389534a5895a1b61e
+[1/120] main_gpt baseline/eventstoryline: completed {'done': 1}
+[2/120] main_qwen baseline/eventstoryline: completed {'done': 1}
+[3/120] main_gpt baseline/maven_ere: completed {'done': 1}
+[4/120] main_gpt baseline/fincausal: completed {'done': 1}
+[5/120] main_qwen baseline/maven_ere: completed {'done': 1}
+[6/120] main_qwen baseline/fincausal: completed {'done': 1}
+[7/120] main_gpt baseline/causalbank: completed {'done': 1}
+[8/120] main_qwen baseline/causalbank: completed {'done': 1}
+[9/120] main_gpt icl/maven_ere: completed {'done': 1}
+[10/120] main_qwen icl/maven_ere: completed {'done': 1}
+[11/120] main_gpt icl/eventstoryline: completed {'done': 1}
+[12/120] main_qwen icl/eventstoryline: completed {'done': 1}
+[13/120] main_gpt icl/fincausal: completed {'done': 1}
+[14/120] main_qwen icl/fincausal: completed {'done': 1}
+[15/120] main_gpt baseline/docred_causal: completed {'done': 1}
+[16/120] main_gpt icl/docred_causal: completed {'done': 1}
+[17/120] main_gpt icl/causalbank: completed {'done': 1}
+[18/120] main_qwen icl/causalbank: completed {'done': 1}
+[19/120] main_qwen baseline/docred_causal: completed {'done': 1}
+[20/120] main_gpt cot/maven_ere: completed {'done': 1}
+[21/120] main_gpt cot/eventstoryline: completed {'done': 1}
+[22/120] main_qwen icl/docred_causal: completed {'done': 1}
+[23/120] main_qwen cot/eventstoryline: completed {'done': 1}
+[24/120] main_gpt cot/fincausal: completed {'done': 1}
+[25/120] main_qwen cot/fincausal: completed {'done': 1}
+[26/120] main_qwen cot/maven_ere: completed {'done': 1}
+[27/120] main_gpt cot/causalbank: completed {'done': 1}
+[28/120] main_qwen cot/causalbank: completed {'done': 1}
+[29/120] main_gpt growlrag/maven_ere: completed {'done': 1}
+[30/120] main_gpt cot/docred_causal: completed {'done': 1}
+[31/120] main_gpt growlrag/eventstoryline: completed {'done': 1}
+[32/120] main_qwen growlrag/maven_ere: completed {'done': 1}
+[33/120] main_gpt growlrag/fincausal: completed {'done': 1}
+[34/120] main_qwen growlrag/eventstoryline: completed {'done': 1}
+[35/120] main_gpt growlrag/docred_causal: completed {'done': 1}
+[36/120] main_qwen growlrag/fincausal: completed {'done': 1}
+[37/120] main_gpt growlrag/causalbank: completed {'done': 1}
+[38/120] main_qwen growlrag/causalbank: completed {'done': 1}
+[39/120] main_gpt ograg/maven_ere: completed {'done': 1}
+[40/120] main_qwen ograg/maven_ere: completed {'done': 1}
+[41/120] main_gpt ograg/eventstoryline: completed {'done': 1}
+[42/120] main_qwen ograg/eventstoryline: completed {'done': 1}
+[43/120] main_gpt ograg/fincausal: completed {'done': 1}
+[44/120] main_qwen ograg/fincausal: completed {'done': 1}
+[45/120] main_qwen cot/docred_causal: completed {'done': 1}
+[46/120] main_gpt ograg/docred_causal: completed {'done': 1}
+[47/120] main_gpt ograg/causalbank: completed {'done': 1}
+[48/120] main_qwen ograg/causalbank: completed {'done': 1}
+[49/120] main_gpt chunk_orag/maven_ere: completed {'done': 1}
+[50/120] main_qwen chunk_orag/maven_ere: completed {'done': 1}
+[51/120] main_gpt chunk_orag/eventstoryline: completed {'done': 1}
+[52/120] main_qwen chunk_orag/eventstoryline: completed {'done': 1}
+[53/120] main_gpt chunk_orag/fincausal: completed {'done': 1}
+[54/120] main_qwen growlrag/docred_causal: completed {'done': 1}
+[55/120] main_qwen ograg/docred_causal: completed {'done': 1}
+[56/120] main_qwen chunk_orag/fincausal: completed {'done': 1}
+[57/120] main_gpt chunk_orag/causalbank: completed {'done': 1}
+[58/120] main_qwen chunk_orag/causalbank: completed {'done': 1}
+[59/120] main_gpt kg_rag/maven_ere: completed {'done': 1}
+[60/120] main_qwen kg_rag/maven_ere: completed {'done': 1}
+[61/120] main_gpt kg_rag/eventstoryline: completed {'done': 1}
+[62/120] main_gpt chunk_orag/docred_causal: completed {'done': 1}
+[63/120] main_gpt kg_rag/fincausal: completed {'done': 1}
+[64/120] main_qwen kg_rag/eventstoryline: completed {'done': 1}
+[65/120] main_qwen kg_rag/fincausal: completed {'done': 1}
+[66/120] main_gpt kg_rag/docred_causal: completed {'done': 1}
+[67/120] main_gpt kg_rag/causalbank: completed {'done': 1}
+[68/120] main_qwen kg_rag/causalbank: completed {'done': 1}
+[69/120] main_gpt community_kgrag/maven_ere: completed {'done': 1}
+[70/120] main_qwen community_kgrag/maven_ere: completed {'done': 1}
+[71/120] main_gpt community_kgrag/eventstoryline: completed {'done': 1}
+[72/120] main_qwen community_kgrag/eventstoryline: completed {'done': 1}
+[73/120] main_qwen kg_rag/docred_causal: completed {'done': 1}
+[74/120] main_gpt community_kgrag/fincausal: completed {'done': 1}
+[75/120] main_qwen community_kgrag/fincausal: completed {'done': 1}
+[76/120] main_qwen chunk_orag/docred_causal: completed {'done': 1}
+[77/120] main_gpt community_kgrag/causalbank: completed {'done': 1}
+[78/120] main_qwen community_kgrag/causalbank: completed {'done': 1}
+[79/120] main_gpt triple_kg_rag/maven_ere: completed {'done': 1}
+[80/120] main_gpt community_kgrag/docred_causal: completed {'done': 1}
+[81/120] main_gpt triple_kg_rag/eventstoryline: completed {'done': 1}
+[82/120] main_qwen triple_kg_rag/maven_ere: completed {'done': 1}
+[83/120] main_qwen triple_kg_rag/eventstoryline: completed {'done': 1}
+[84/120] main_gpt triple_kg_rag/fincausal: completed {'done': 1}
+[85/120] main_qwen triple_kg_rag/fincausal: completed {'done': 1}
+[86/120] main_qwen community_kgrag/docred_causal: completed {'done': 1}
+[87/120] main_gpt triple_kg_rag/causalbank: completed {'done': 1}
+[88/120] main_qwen triple_kg_rag/causalbank: completed {'done': 1}
+[89/120] main_gpt agentic_hybrid/maven_ere: completed {'done': 1}
+[90/120] main_qwen agentic_hybrid/maven_ere: completed {'done': 1}
+[91/120] main_gpt agentic_hybrid/eventstoryline: completed {'done': 1}
+[92/120] main_qwen agentic_hybrid/eventstoryline: completed {'done': 1}
+[93/120] main_gpt agentic_hybrid/fincausal: completed {'done': 1}
+[94/120] main_gpt triple_kg_rag/docred_causal: completed {'done': 1}
+[95/120] main_qwen agentic_hybrid/fincausal: completed {'done': 1}
+[96/120] main_qwen triple_kg_rag/docred_causal: completed {'done': 1}
+[97/120] main_gpt agentic_hybrid/causalbank: completed {'done': 1}
+[98/120] main_gpt agentic_hybrid/docred_causal: completed {'done': 1}
+[99/120] main_gpt langgraph_agentic_simple/maven_ere: completed {'done': 1}
+[100/120] main_qwen langgraph_agentic_simple/maven_ere: completed {'done': 1}
+[101/120] main_gpt langgraph_agentic_simple/eventstoryline: completed {'done': 1}
+[102/120] main_qwen langgraph_agentic_simple/eventstoryline: completed {'done': 1}
+[103/120] main_gpt langgraph_agentic_simple/fincausal: completed {'done': 1}
+[104/120] main_qwen langgraph_agentic_simple/fincausal: completed {'done': 1}
+[105/120] main_qwen agentic_hybrid/docred_causal: completed {'done': 1}
+[106/120] main_qwen agentic_hybrid/causalbank: completed {'done': 1}
+[107/120] main_gpt langgraph_agentic_simple/causalbank: completed {'done': 1}
+[108/120] main_qwen langgraph_agentic_simple/causalbank: completed {'done': 1}
+[109/120] main_gpt marag/maven_ere: completed {'done': 1}
+[110/120] main_gpt langgraph_agentic_simple/docred_causal: completed {'done': 1}
+[111/120] main_qwen marag/maven_ere: completed {'done': 1}
+[112/120] main_gpt marag/eventstoryline: completed {'done': 1}
+[113/120] main_qwen marag/eventstoryline: completed {'done': 1}
+[114/120] main_qwen marag/fincausal: completed {'done': 1}
+[115/120] main_gpt marag/fincausal: completed {'done': 1}
+[116/120] main_qwen langgraph_agentic_simple/docred_causal: completed {'done': 1}
+[117/120] main_gpt marag/docred_causal: completed {'done': 1}
+[118/120] main_gpt marag/causalbank: completed {'done': 1}
+[119/120] main_qwen marag/docred_causal: completed {'done': 1}
+[120/120] main_qwen marag/causalbank: completed {'done': 1}
+
+CAMPAIGN COMPLETE
+Started jobs: 120 / 120
+Results: {'completed': 120}
+Terminal failures: 0
+Report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_journal/reports/campaign_e8b0ac18472143f389534a5895a1b61e.json
+To compute evaluation metrics:
+  python scripts/kbs_protocol.py report --profile openrouter --phase main_gpt
+  python scripts/kbs_protocol.py report --profile openrouter --phase main_qwen

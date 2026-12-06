@@ -1,0 +1,5 @@
+ORIGINAL SOURCE VERIFIED: 143 files
+DOCRED LOCK VERIFIED: asym_16_8_4 {"alias":true,"caps":{"base":16384,"gap":8192,"verifier":4096},"effort":null,"gap":true,"kg":"historical","rounds":1,"verifier":true,"web":true}
+eventstoryline: 443 rows; ontology=owltime; KG verified {'num_docs': 10, 'num_triples': 147, 'num_nodes': 119, 'num_edges': 147}; KG-source ID overlap=20; 3 shot rows, 3 distinct IDs
+  examples: ['EventStoryLine - 1_10ecbplus', 'EventStoryLine - 1_11ecbplus', 'EventStoryLine - 1_12ecbplus']
+STATUS eventstoryline 443/443 {'api': 443} F1 8.2672 API observed USD 0.62682

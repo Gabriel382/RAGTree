@@ -1,3 +1,20 @@
 data/
 *.jsonl
 *.json
+
+# KBS Journal generated checkpoints, full prompts, API traces and experiment logs
+results/kbs_journal/
+.kbs_patch_backups/
+
+# Generated KBS indexes
+/results/kbs_index_build*/**/index/**/*.npy
+/results/kbs_index_build*/**/index/**/*.index
+/results/kbs_index_build*/**/index/**/*.faiss
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Runtime locks
+.campaign.lock
+.relink.lock

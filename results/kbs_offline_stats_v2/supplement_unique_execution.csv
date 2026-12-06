@@ -1,0 +1,11 @@
+model,dataset,sample,unique_saved_requests,invalid_checkpoints,prompt_tokens_observed,prompt_tokens_covered_rows,completion_tokens_observed,completion_tokens_covered_rows,total_tokens_observed,total_tokens_covered_rows,cost_observed,cost_covered_rows,reasoning_tokens_observed,reasoning_tokens_covered_rows,elapsed_seconds_sum,elapsed_seconds_covered_rows,retrieval_and_prompt_seconds_sum,retrieval_and_prompt_seconds_covered_rows,parse_ok_true,parse_ok_covered_rows,empty_content_true,empty_content_covered_rows,trimmed_retrieval_true,trimmed_retrieval_covered_rows,native_json_valid_true,native_json_valid_covered_rows,strict_json_valid_true,strict_json_valid_covered_rows,has_context_true,has_context_covered_rows,nonempty_context_true,nonempty_context_covered_rows,length_count,finish_covered_rows
+gptoss,eventstoryline,100,1094,0,6469271,1094,875738,1094,7345009,1094,,0,,0,13525.926022914704,1094,,0,,0,,0,,0,,0,,0,,0,,0,14,1094
+gptoss,docred_causal,100,1201,0,8321001,1201,1607968,1201,9928969,1201,,0,,0,26838.563040873036,1201,,0,,0,,0,,0,,0,,0,,0,,0,48,1201
+gptoss,maven_ere,100,935,0,7940636,935,740189,935,8680825,935,,0,,0,12312.757512120064,935,,0,,0,,0,,0,,0,,0,,0,,0,12,935
+gptoss,eventstoryline,50,1500,0,9387228,1500,1168567,1500,10555795,1500,,0,,0,18989.786844167393,1500,,0,,0,,0,,0,,0,,0,,0,,0,13,1500
+gptoss,docred_causal,50,1500,0,10602228,1500,2063875,1500,12666103,1500,,0,,0,35213.38674922008,1500,,0,,0,,0,,0,,0,,0,,0,,0,98,1500
+gemma,eventstoryline,100,1089,0,8235124,1089,624724,1089,8859848,1089,,0,,0,12658.736157980748,1089,,0,,0,,0,,0,,0,,0,,0,,0,12,1089
+gemma,docred_causal,100,1214,0,10233093,1214,1072864,1214,11305957,1214,,0,,0,24237.4020077209,1214,,0,,0,,0,,0,,0,,0,,0,,0,2,1214
+gemma,maven_ere,100,935,0,10198373,935,321694,935,10520067,935,,0,,0,7695.3641856899485,935,,0,,0,,0,,0,,0,,0,,0,,0,17,935
+gemma,eventstoryline,50,1500,0,12062384,1500,931304,1500,12993688,1500,,0,,0,18589.305254553445,1500,,0,,0,,0,,0,,0,,0,,0,,0,24,1500
+gemma,docred_causal,50,1500,0,13004846,1500,1036563,1500,14041409,1500,,0,,0,24157.16730873147,1500,,0,,0,,0,,0,,0,,0,,0,,0,4,1500

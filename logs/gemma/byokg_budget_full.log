@@ -1,0 +1,306 @@
+ORIGINAL SOURCE: VERIFIED archive (SHA-256 manifest, 138 files)
+INSTALLED SOURCE DRIFT (isolated archive used; installed files untouched):
+    configs/default.yaml
+    ragtree/processing/orchestrators/relations_runner.py
+    ragtree/processing/rag/base_strategy.py
+    ragtree/processing/rag/strategies/marag_relations.py
+    ragtree/services/llm/llm.py
+(*) ORIGINAL BYOKG-RAG + EXPLICIT 3 SHOTS / local vLLM
+DATASET eventstoryline: all_rows=443 full_rows=254 evaluation_filter=full
+Historical notebook: --doc-type-filter full (254 docs); KG: first 10 full docs.
+Selected for evaluation: 254 / 254
+Original system prompt chars: 490 original KG path: data/kg/eventstoryline__types=full_skip=0_limit=10__kg.json
+Examples: 3 actual labelled documents, IDs:
+  EventStoryLine - 1_10ecbplus
+  EventStoryLine - 1_11ecbplus
+  EventStoryLine - 1_12ecbplus
+HISTORICAL KG CONTENT: PASS; exact original builder result matched: 10 full docs, 147 gold edges, 119 nodes
+KG original stats: {'num_docs': 10, 'num_triples': 147, 'num_nodes': 119, 'num_edges': 147} KG-source overlap in selected: 10
+3-shot overlap in selected: 3 gold-derived per-doc relation-label schemas: YES
+Generation overrides (original NONE): {'max_tokens': 4096, 'temperature': 0.0, 'reasoning_effort': None}
+3-shot prompt parity: PASS; original KG retrieval, original user format, 3 separate examples
+CHECKPOINT cached=5 pending=249 sample=254 workers=8 batch=48
+OUTPUT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/eventstoryline/local_gemma_full_254
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796264617, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-bad4b353a1e673db', 'object': 'model_permission', 'created': 1796264617, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+local vLLM local single-document precheck saved: 00005-4e44d33cb8584887
+WAVE 1: saved 48/48 errors=0 pending=200
+WAVE 2: saved 48/48 errors=0 pending=152
+WAVE 3: saved 48/48 errors=0 pending=104
+WAVE 4: saved 48/48 errors=0 pending=56
+WAVE 5: saved 48/48 errors=0 pending=8
+WAVE 6: saved 8/8 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 254, "docs_with_entities": 254, "nonempty_context": 10, "retrieved_items": 147, "native_json_valid": 254, "native_json_invalid": 0, "truncated": 0, "outside_source_and_demos": 244, "outside_source_and_demos_nonempty": 0, "bare_json_valid": 5}
+BYOKG CONTEXT BUDGET DIAGNOSTICS: {"budget_reduced_docs": 0, "native_target_triples": 147, "supplied_target_triples": 147, "target_context_removed_docs": 0, "native_demo_triples": 11430, "supplied_demo_triples": 11430, "max_fitted_prompt_tokens": 20233}
+
+=== FINISHED EventStoryLine / BYOKG-RAG (full): 254/254; MICRO-F1 = 5.0327% ===
+ TP=146 FP=0 FN=5510
+ F1 EXCLUDING KG gold-source and demonstration docs: 0.0000% (244 docs)
+ historical BYOKG-RAG EventStoryLine reported F1: 11.89%; original notebook uses --doc-type-filter full; current 3-shot/model protocol differs
+ completed, report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/eventstoryline/local_gemma_full_254/comparison.json
+ORIGINAL SOURCE: VERIFIED archive (SHA-256 manifest, 138 files)
+INSTALLED SOURCE DRIFT (isolated archive used; installed files untouched):
+    configs/default.yaml
+    ragtree/processing/orchestrators/relations_runner.py
+    ragtree/processing/rag/base_strategy.py
+    ragtree/processing/rag/strategies/marag_relations.py
+    ragtree/services/llm/llm.py
+(*) ORIGINAL BYOKG-RAG + EXPLICIT 3 SHOTS / local vLLM
+DATASET fincausal: all_rows=967 train_rows=24 evaluation_filter=all
+Historical notebook: KG from ALL train.csv docs; evaluate ALL 967 docs.
+Selected for evaluation: 967 / 967
+Original system prompt chars: 490 original KG path: data/kg/fincausal__types=train.csv_skip=0_limit=None__kg.json
+Examples: 3 actual labelled ROWS, IDs:
+  FinCausal - a39155e8dec741b9
+  FinCausal - a39155e8dec741b9
+  FinCausal - e5f6f22cf77ec792
+Distinct shot document IDs: 2
+NOTE: this matches OntoRAG shot-row policy; FinCausal may repeat a document ID.
+HISTORICAL KG CONTENT: PASS; verified against original builder: 24 train.csv docs, 24 gold edges, 48 nodes
+KG original stats: {'num_docs': 24, 'num_triples': 24, 'num_nodes': 48, 'num_edges': 24} KG-source overlap in selected: 24 / 967
+3-shot overlap in selected: 3 gold-derived per-doc relation-label schemas: YES
+WARNING: Gold-source overlap means this is NOT an independent held-out score.
+Generation overrides (original NONE): {'max_tokens': 4096, 'temperature': 0.0, 'reasoning_effort': None}
+3-shot prompt parity: PASS; original KG retrieval, original user format, 3 separate examples
+CHECKPOINT cached=5 pending=962 sample=967 workers=8 batch=48
+OUTPUT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/fincausal/local_gemma_all_967
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796264706, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-9597c1b26500e1ff', 'object': 'model_permission', 'created': 1796264706, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+local vLLM local single-document precheck saved: 00005-33f30bf85d17abc9
+WAVE 1: saved 48/48 errors=0 pending=913
+WAVE 2: saved 48/48 errors=0 pending=865
+WAVE 3: saved 48/48 errors=0 pending=817
+WAVE 4: saved 48/48 errors=0 pending=769
+WAVE 5: saved 48/48 errors=0 pending=721
+WAVE 6: saved 48/48 errors=0 pending=673
+WAVE 7: saved 48/48 errors=0 pending=625
+WAVE 8: saved 48/48 errors=0 pending=577
+WAVE 9: saved 48/48 errors=0 pending=529
+WAVE 10: saved 48/48 errors=0 pending=481
+WAVE 11: saved 48/48 errors=0 pending=433
+WAVE 12: saved 48/48 errors=0 pending=385
+WAVE 13: saved 48/48 errors=0 pending=337
+WAVE 14: saved 48/48 errors=0 pending=289
+WAVE 15: saved 48/48 errors=0 pending=241
+WAVE 16: saved 48/48 errors=0 pending=193
+WAVE 17: saved 48/48 errors=0 pending=145
+WAVE 18: saved 48/48 errors=0 pending=97
+WAVE 19: saved 48/48 errors=0 pending=49
+WAVE 20: saved 48/48 errors=0 pending=1
+WAVE 21: saved 1/1 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 967, "docs_with_entities": 956, "nonempty_context": 24, "retrieved_items": 24, "native_json_valid": 967, "native_json_invalid": 0, "truncated": 0, "outside_source_and_demos": 943, "outside_source_and_demos_nonempty": 0, "bare_json_valid": 692}
+BYOKG CONTEXT BUDGET DIAGNOSTICS: {"budget_reduced_docs": 0, "native_target_triples": 24, "supplied_target_triples": 24, "target_context_removed_docs": 0, "native_demo_triples": 2901, "supplied_demo_triples": 2901, "max_fitted_prompt_tokens": 2716}
+
+=== FINISHED FinCausal / BYOKG-RAG (all): 967/967; MICRO-F1 = 85.5407% ===
+ TP=704 FP=13 FN=225
+ F1 EXCLUDING KG gold-source and demonstration docs: 85.1064% (943 docs)
+ historical BYOKG-RAG FinCausal reported F1: 97.66%; original KG uses all train.csv gold docs; 3-shot/model protocol differs
+ completed, report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/fincausal/local_gemma_all_967/comparison.json
+ORIGINAL SOURCE: VERIFIED archive (SHA-256 manifest, 138 files)
+INSTALLED SOURCE DRIFT (isolated archive used; installed files untouched):
+    configs/default.yaml
+    ragtree/processing/orchestrators/relations_runner.py
+    ragtree/processing/rag/base_strategy.py
+    ragtree/processing/rag/strategies/marag_relations.py
+    ragtree/services/llm/llm.py
+(*) ORIGINAL BYOKG-RAG + EXPLICIT 3 SHOTS; Gemma FP8 / local vLLM
+DATASET ORDER: docred_causal (998) -> causalbank (1080) -> maven_ere (3516)
+NOTE: archival BYOKG-RAG used 0 examples; 3 examples are the requested experimental extension.
+PREFLIGHT ALL datasets + historical gold-KGs BEFORE any local calls:
+HISTORICAL KG CONTENT: PASS; verified against original builder: 3053 train_annotated docs, 38180 gold edges, 59493 nodes
+  docred_causal: evaluation=998, KG_source=3053 train_annotated docs, KG scored overlap=0, demonstrations=3, distinct demo IDs=3
+    demonstrations:
+      DocRED - 39e574424a501d33
+      DocRED - 00788364adf6ddea
+      DocRED - a5bb5cc725208e81
+HISTORICAL KG CONTENT: PASS; verified against original builder: 20 resulted_from docs, 2402 gold edges, 173 nodes
+  causalbank: evaluation=1080, KG_source=20 resulted_from docs, KG scored overlap=20, demonstrations=3, distinct demo IDs=3
+    demonstrations:
+      CausalBank - e324949663db4295
+      CausalBank - 1888564a59facd05
+      CausalBank - cf8297eed0ceeb3d
+HISTORICAL KG CONTENT: PASS; verified against original builder: 2828 train docs, 36316 gold edges, 67146 nodes
+  maven_ere: evaluation=3516, KG_source=2828 train docs, KG scored overlap=2828, demonstrations=3, distinct demo IDs=3
+    demonstrations:
+      MAVEN_ERE - 551c33b915b4eb70
+      MAVEN_ERE - 2002c29914e6d8b5
+      MAVEN_ERE - b9c7a237df1cee08
+PREFLIGHT ALL PASS; none of the installed RAGTree files was modified.
+
+[docred_causal] Original notebook: KG source=train_annotated (all rows, skip=0), evaluation=dev: 998/998 docs
+  original KG: /home/galencarmedeiro/git/postdoc/ragtree/data/kg/docred_causal__types=train_annotated_skip=0_limit=None__kg.json; source-overlap=0; example-overlap=3; GOLD-derived allowed relation keys: YES
+  original KG retrieval: 1 hop, max 200 triples; original generation overrides: NONE unless explicitly requested
+  explicit 3 examples: 3 rows, 3 distinct IDs, pool=dev
+  original strategy KG prompt + 3 labeled examples: PASS
+  CHECKPOINT cached=5 pending=993 workers=8 batch=48 at /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/docred_causal/local_gemma_dev_998
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796264936, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-9f9b626206625273', 'object': 'model_permission', 'created': 1796264936, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00005-00bbef3a9e2cc2fd
+  [docred_causal] wave 1: saved 48/48, errors=0, pending=944
+  [docred_causal] wave 2: saved 48/48, errors=0, pending=896
+  [docred_causal] wave 3: saved 48/48, errors=0, pending=848
+  [docred_causal] wave 4: saved 48/48, errors=0, pending=800
+  [docred_causal] wave 5: saved 48/48, errors=0, pending=752
+  [docred_causal] wave 6: saved 48/48, errors=0, pending=704
+  [docred_causal] wave 7: saved 48/48, errors=0, pending=656
+  [docred_causal] wave 8: saved 48/48, errors=0, pending=608
+  [docred_causal] wave 9: saved 48/48, errors=0, pending=560
+  [docred_causal] wave 10: saved 48/48, errors=0, pending=512
+  [docred_causal] wave 11: saved 48/48, errors=0, pending=464
+  [docred_causal] wave 12: saved 48/48, errors=0, pending=416
+  [docred_causal] wave 13: saved 48/48, errors=0, pending=368
+  [docred_causal] wave 14: saved 48/48, errors=0, pending=320
+  [docred_causal] wave 15: saved 48/48, errors=0, pending=272
+  [docred_causal] wave 16: saved 48/48, errors=0, pending=224
+  [docred_causal] wave 17: saved 48/48, errors=0, pending=176
+  [docred_causal] wave 18: saved 48/48, errors=0, pending=128
+  [docred_causal] wave 19: saved 48/48, errors=0, pending=80
+  [docred_causal] wave 20: saved 48/48, errors=0, pending=32
+  [docred_causal] wave 21: saved 32/32, errors=0, pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 998, "docs_with_entities": 998, "nonempty_context": 0, "retrieved_items": 0, "native_json_valid": 954, "native_json_invalid": 44, "truncated": 6, "outside_source_and_demos": 995, "outside_source_and_demos_nonempty": 0}
+BYOKG CONTEXT BUDGET DIAGNOSTICS: {"budget_reduced_docs": 0, "native_target_triples": 0, "supplied_target_triples": 0, "target_context_removed_docs": 0, "native_demo_triples": 0, "supplied_demo_triples": 0, "max_fitted_prompt_tokens": 11846}
+
+=== FINISHED BYOKG-RAG / docred_causal: 998/998; MICRO-F1 = 13.2496% ===
+ TP=960 FP=1256 FN=11315
+ F1 excluding KG-source and demonstration documents: 13.3241% (995 docs)
+ KG-source overlap: 0 documents; 3-shot overlap: 3
+ Historical notebook used NO demonstrations; three-shot protocol differs.
+ REPORT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/docred_causal/local_gemma_dev_998/comparison.json
+  updated cumulative summary: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/summary_all_completed.json
+
+[causalbank] Original notebook: KG source=resulted_from (all rows, skip=0), evaluation=all: 1080/1080 docs
+  original KG: /home/galencarmedeiro/git/postdoc/ragtree/data/kg/causalbank__types=resulted_from_skip=0_limit=None__kg.json; source-overlap=20; example-overlap=3; GOLD-derived allowed relation keys: YES
+  original KG retrieval: 1 hop, max 200 triples; original generation overrides: NONE unless explicitly requested
+  explicit 3 examples: 3 rows, 3 distinct IDs, pool=resulted_from
+  original strategy KG prompt + 3 labeled examples: PASS
+  CHECKPOINT cached=5 pending=1075 workers=8 batch=48 at /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/causalbank/local_gemma_all_1080
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796266792, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-8061bab781a2251d', 'object': 'model_permission', 'created': 1796266792, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00005-f4a62909c1cdaf8f
+  [causalbank] wave 1: saved 48/48, errors=0, pending=1026
+  [causalbank] wave 2: saved 48/48, errors=0, pending=978
+  [causalbank] wave 3: saved 48/48, errors=0, pending=930
+  [causalbank] wave 4: saved 48/48, errors=0, pending=882
+  [causalbank] wave 5: saved 48/48, errors=0, pending=834
+  [causalbank] wave 6: saved 48/48, errors=0, pending=786
+  [causalbank] wave 7: saved 48/48, errors=0, pending=738
+  [causalbank] wave 8: saved 48/48, errors=0, pending=690
+  [causalbank] wave 9: saved 48/48, errors=0, pending=642
+  [causalbank] wave 10: saved 48/48, errors=0, pending=594
+  [causalbank] wave 11: saved 48/48, errors=0, pending=546
+  [causalbank] wave 12: saved 48/48, errors=0, pending=498
+  [causalbank] wave 13: saved 48/48, errors=0, pending=450
+  [causalbank] wave 14: saved 48/48, errors=0, pending=402
+  [causalbank] wave 15: saved 48/48, errors=0, pending=354
+  [causalbank] wave 16: saved 48/48, errors=0, pending=306
+  [causalbank] wave 17: saved 48/48, errors=0, pending=258
+  [causalbank] wave 18: saved 48/48, errors=0, pending=210
+  [causalbank] wave 19: saved 48/48, errors=0, pending=162
+  [causalbank] wave 20: saved 48/48, errors=0, pending=114
+  [causalbank] wave 21: saved 48/48, errors=0, pending=66
+  [causalbank] wave 22: saved 48/48, errors=0, pending=18
+  [causalbank] wave 23: saved 18/18, errors=0, pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 1080, "docs_with_entities": 1080, "nonempty_context": 268, "retrieved_items": 8645, "native_json_valid": 1072, "native_json_invalid": 8, "truncated": 0, "outside_source_and_demos": 1060, "outside_source_and_demos_nonempty": 248}
+BYOKG CONTEXT BUDGET DIAGNOSTICS: {"budget_reduced_docs": 1080, "native_target_triples": 45492, "supplied_target_triples": 8645, "target_context_removed_docs": 0, "native_demo_triples": 648000, "supplied_demo_triples": 136110, "max_fitted_prompt_tokens": 28672}
+
+=== FINISHED BYOKG-RAG / causalbank: 1080/1080; MICRO-F1 = 0.1984% ===
+ TP=166 FP=21 FN=166944
+ F1 excluding KG-source and demonstration documents: 0.1092% (1060 docs)
+ KG-source overlap: 20 documents; 3-shot overlap: 3
+ Historical notebook used NO demonstrations; three-shot protocol differs.
+ REPORT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/causalbank/local_gemma_all_1080/comparison.json
+  updated cumulative summary: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/summary_all_completed.json
+
+[maven_ere] Original notebook: KG source=train (all rows, skip=0), evaluation=all: 3516/3516 docs
+  original KG: /home/galencarmedeiro/git/postdoc/ragtree/data/kg/maven_ere__types=train_skip=0_limit=None__kg.json; source-overlap=2828; example-overlap=3; GOLD-derived allowed relation keys: YES
+  original KG retrieval: 1 hop, max 200 triples; original generation overrides: NONE unless explicitly requested
+  explicit 3 examples: 3 rows, 3 distinct IDs, pool=train
+  original strategy KG prompt + 3 labeled examples: PASS
+  CHECKPOINT cached=5 pending=3511 workers=8 batch=48 at /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/maven_ere/local_gemma_all_3516
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796267531, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-8cf243ca90f97802', 'object': 'model_permission', 'created': 1796267531, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00005-4051f5175d8ecb42
+  [maven_ere] wave 1: saved 48/48, errors=0, pending=3462
+  [maven_ere] wave 2: saved 48/48, errors=0, pending=3414
+  [maven_ere] wave 3: saved 48/48, errors=0, pending=3366
+  [maven_ere] wave 4: saved 48/48, errors=0, pending=3318
+  [maven_ere] wave 5: saved 48/48, errors=0, pending=3270
+  [maven_ere] wave 6: saved 48/48, errors=0, pending=3222
+  [maven_ere] wave 7: saved 48/48, errors=0, pending=3174
+  [maven_ere] wave 8: saved 48/48, errors=0, pending=3126
+  [maven_ere] wave 9: saved 48/48, errors=0, pending=3078
+  [maven_ere] wave 10: saved 48/48, errors=0, pending=3030
+  [maven_ere] wave 11: saved 48/48, errors=0, pending=2982
+  [maven_ere] wave 12: saved 48/48, errors=0, pending=2934
+  [maven_ere] wave 13: saved 48/48, errors=0, pending=2886
+  [maven_ere] wave 14: saved 48/48, errors=0, pending=2838
+  [maven_ere] wave 15: saved 48/48, errors=0, pending=2790
+  [maven_ere] wave 16: saved 48/48, errors=0, pending=2742
+  [maven_ere] wave 17: saved 48/48, errors=0, pending=2694
+  [maven_ere] wave 18: saved 48/48, errors=0, pending=2646
+  [maven_ere] wave 19: saved 48/48, errors=0, pending=2598
+  [maven_ere] wave 20: saved 48/48, errors=0, pending=2550
+  [maven_ere] wave 21: saved 48/48, errors=0, pending=2502
+  [maven_ere] wave 22: saved 48/48, errors=0, pending=2454
+  [maven_ere] wave 23: saved 48/48, errors=0, pending=2406
+  [maven_ere] wave 24: saved 48/48, errors=0, pending=2358
+  [maven_ere] wave 25: saved 48/48, errors=0, pending=2310
+  [maven_ere] wave 26: saved 48/48, errors=0, pending=2262
+  [maven_ere] wave 27: saved 48/48, errors=0, pending=2214
+  [maven_ere] wave 28: saved 48/48, errors=0, pending=2166
+  [maven_ere] wave 29: saved 48/48, errors=0, pending=2118
+  [maven_ere] wave 30: saved 48/48, errors=0, pending=2070
+  [maven_ere] wave 31: saved 48/48, errors=0, pending=2022
+  [maven_ere] wave 32: saved 48/48, errors=0, pending=1974
+  [maven_ere] wave 33: saved 48/48, errors=0, pending=1926
+  [maven_ere] wave 34: saved 48/48, errors=0, pending=1878
+  [maven_ere] wave 35: saved 48/48, errors=0, pending=1830
+  [maven_ere] wave 36: saved 48/48, errors=0, pending=1782
+  [maven_ere] wave 37: saved 48/48, errors=0, pending=1734
+  [maven_ere] wave 38: saved 48/48, errors=0, pending=1686
+  [maven_ere] wave 39: saved 48/48, errors=0, pending=1638
+  [maven_ere] wave 40: saved 48/48, errors=0, pending=1590
+  [maven_ere] wave 41: saved 48/48, errors=0, pending=1542
+  [maven_ere] wave 42: saved 48/48, errors=0, pending=1494
+  [maven_ere] wave 43: saved 48/48, errors=0, pending=1446
+  [maven_ere] wave 44: saved 48/48, errors=0, pending=1398
+  [maven_ere] wave 45: saved 48/48, errors=0, pending=1350
+  [maven_ere] wave 46: saved 48/48, errors=0, pending=1302
+  [maven_ere] wave 47: saved 48/48, errors=0, pending=1254
+  [maven_ere] wave 48: saved 48/48, errors=0, pending=1206
+  [maven_ere] wave 49: saved 48/48, errors=0, pending=1158
+  [maven_ere] wave 50: saved 48/48, errors=0, pending=1110
+  [maven_ere] wave 51: saved 48/48, errors=0, pending=1062
+  [maven_ere] wave 52: saved 48/48, errors=0, pending=1014
+  [maven_ere] wave 53: saved 48/48, errors=0, pending=966
+  [maven_ere] wave 54: saved 48/48, errors=0, pending=918
+  [maven_ere] wave 55: saved 48/48, errors=0, pending=870
+  [maven_ere] wave 56: saved 48/48, errors=0, pending=822
+  [maven_ere] wave 57: saved 48/48, errors=0, pending=774
+  [maven_ere] wave 58: saved 48/48, errors=0, pending=726
+  [maven_ere] wave 59: saved 48/48, errors=0, pending=678
+  [maven_ere] wave 60: saved 48/48, errors=0, pending=630
+  [maven_ere] wave 61: saved 48/48, errors=0, pending=582
+  [maven_ere] wave 62: saved 48/48, errors=0, pending=534
+  [maven_ere] wave 63: saved 48/48, errors=0, pending=486
+  [maven_ere] wave 64: saved 48/48, errors=0, pending=438
+  [maven_ere] wave 65: saved 48/48, errors=0, pending=390
+  [maven_ere] wave 66: saved 48/48, errors=0, pending=342
+  [maven_ere] wave 67: saved 48/48, errors=0, pending=294
+  [maven_ere] wave 68: saved 48/48, errors=0, pending=246
+  [maven_ere] wave 69: saved 48/48, errors=0, pending=198
+  [maven_ere] wave 70: saved 48/48, errors=0, pending=150
+  [maven_ere] wave 71: saved 48/48, errors=0, pending=102
+  [maven_ere] wave 72: saved 48/48, errors=0, pending=54
+  [maven_ere] wave 73: saved 48/48, errors=0, pending=6
+  [maven_ere] wave 74: saved 6/6, errors=0, pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 3516, "docs_with_entities": 3516, "nonempty_context": 2828, "retrieved_items": 33210, "native_json_valid": 3513, "native_json_invalid": 3, "truncated": 4, "bare_json_valid": 4, "outside_source_and_demos": 688, "outside_source_and_demos_nonempty": 0}
+BYOKG CONTEXT BUDGET DIAGNOSTICS: {"budget_reduced_docs": 162, "native_target_triples": 36312, "supplied_target_triples": 33210, "target_context_removed_docs": 0, "native_demo_triples": 133608, "supplied_demo_triples": 133552, "max_fitted_prompt_tokens": 28671}
+
+=== FINISHED BYOKG-RAG / maven_ere: 3516/3516; MICRO-F1 = 82.2148% ===
+ TP=32347 FP=328 FN=13667
+ F1 excluding KG-source and demonstration documents: 0.0000% (688 docs)
+ KG-source overlap: 2828 documents; 3-shot overlap: 3
+ Historical notebook used NO demonstrations; three-shot protocol differs.
+ REPORT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/maven_ere/local_gemma_all_3516/comparison.json
+  updated cumulative summary: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_budget_v2/out4096/summary_all_completed.json
+
+ALL REQUESTED DATASETS COMPLETED: 3 / 3
+  docred_causal: F1=13.2496%, excluding KG-source/demos=13.324080499653018
+  causalbank: F1=0.1984%, excluding KG-source/demos=0.10921070993028717
+  maven_ere: F1=82.2148%, excluding KG-source/demos=0.0

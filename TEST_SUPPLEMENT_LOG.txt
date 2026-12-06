@@ -1,0 +1,126 @@
+ORIGINAL SOURCE VERIFIED: 131 files
+ORIGINAL SOURCE VERIFIED: 131 files
+DESIGN: 51 conditions per dataset; 102 document-condition slots before deduplication; no paid API
+eventstoryline population 5 eligible unique 2 selected 2 KG-source rows 1 shots 3
+PREFLIGHT PASS. No model calls.
+ORIGINAL SOURCE VERIFIED: 131 files
+DESIGN: 51 conditions per dataset; 102 document-condition slots before deduplication; no paid API
+eventstoryline population 5 eligible unique 2 selected 2 KG-source rows 1 shots 3
+eventstoryline population 5 eligible unique 2 selected 2 KG-source rows 1 shots 3
+eventstoryline Preparing frozen native retrieval and prompts
+eventstoryline prepared 2 / 2
+eventstoryline slots 102 unique requests 36 cached 0 pending 36
+eventstoryline saved 20 / 36
+eventstoryline saved 36 / 36
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 20, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 10, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+COMPLETE: /tmp/tmpm43rzs7e/results/kbs_gptoss_supp_local_v1/n2_out4096
+ORIGINAL SOURCE VERIFIED: 131 files
+DESIGN: 51 conditions per dataset; 102 document-condition slots before deduplication; no paid API
+eventstoryline population 5 eligible unique 2 selected 2 KG-source rows 1 shots 3
+eventstoryline population 5 eligible unique 2 selected 2 KG-source rows 1 shots 3
+eventstoryline Preparing frozen native retrieval and prompts
+eventstoryline prepared 2 / 2
+eventstoryline slots 102 unique requests 36 cached 36 pending 0
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'chunk_orag', 'k': 20, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 1, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 5, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'k', 'method': 'community_kgrag', 'k': 10, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'icl', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'ograg', 'k': 6, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'chunk_orag', 'k': 12, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'community_kgrag', 'k': 3, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 512, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'budget', 'method': 'arag', 'k': 0, 'extra_budget': 1024, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 43, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'seeds', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.2, 'seed': 44, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'icl', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'ograg', 'k': 6, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'chunk_orag', 'k': 12, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'community_kgrag', 'k': 3, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'original'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'explicit'} F1 100.0
+eventstoryline {'stage': 'prompts', 'method': 'arag', 'k': 0, 'extra_budget': None, 'temperature': 0.0, 'seed': 42, 'prompt': 'recheck'} F1 100.0
+COMPLETE: /tmp/tmpm43rzs7e/results/kbs_gptoss_supp_local_v1/n2_out4096
+PASS: archive validation; source/demo exclusion; native prompt builders and native parsers; exact mock token cap; all phases; paired bootstrap; no paid calls; resumable cache; no duplicate inference

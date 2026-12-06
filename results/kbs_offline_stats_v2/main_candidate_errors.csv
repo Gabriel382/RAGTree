@@ -1,0 +1,73 @@
+model,dataset,method,source,priority,population,error
+gemma,causalbank,arag,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/causalbank/arag/eval_5/predictions.jsonl,10,all_1080,rows 5/1080
+gemma,causalbank,simple,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/causalbank/simple/eval_5/predictions.jsonl,10,all_1080,rows 5/1080
+gemma,docred_causal,arag,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/docred_causal/arag/eval_5/predictions.jsonl,10,dev_998,rows 5/998
+gemma,docred_causal,simple,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/docred_causal/simple/eval_5/predictions.jsonl,10,dev_998,rows 5/998
+gemma,eventstoryline,arag,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/eventstoryline/arag/eval_5/predictions.jsonl,10,all_443,rows 5/443
+gemma,eventstoryline,simple,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/eventstoryline/simple/eval_5/predictions.jsonl,10,all_443,rows 5/443
+gemma,fincausal,arag,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/fincausal/arag/eval_5/predictions.jsonl,10,all_967,rows 5/967
+gemma,fincausal,simple,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/fincausal/simple/eval_5/predictions.jsonl,10,all_967,rows 5/967
+gemma,maven_ere,arag,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/maven_ere/arag/eval_5/predictions.jsonl,10,all_3516,rows 5/3516
+gemma,maven_ere,simple,results/kbs_gemma_local_v1/agentic_3shot_native_v2/out4096/maven_ere/simple/eval_5/predictions.jsonl,10,all_3516,rows 5/3516
+gemma,causalbank,baseline,results/kbs_gemma_local_v1/baseline/out4096/causalbank/eval_5/predictions.jsonl,0,all_1080,rows 5/1080
+gemma,docred_causal,baseline,results/kbs_gemma_local_v1/baseline/out4096/docred_causal/eval_5/predictions.jsonl,0,dev_998,rows 5/998
+gemma,eventstoryline,baseline,results/kbs_gemma_local_v1/baseline/out4096/eventstoryline/eval_5/predictions.jsonl,0,all_443,rows 5/443
+gemma,fincausal,baseline,results/kbs_gemma_local_v1/baseline/out4096/fincausal/eval_5/predictions.jsonl,0,all_967,rows 5/967
+gemma,maven_ere,baseline,results/kbs_gemma_local_v1/baseline/out4096/maven_ere/eval_5/predictions.jsonl,0,all_3516,rows 5/3516
+gemma,causalbank,baseline,results/kbs_gemma_local_v1/baseline_normalized/out4096/causalbank/eval_5/predictions.jsonl,10,all_1080,rows 5/1080
+gemma,docred_causal,baseline,results/kbs_gemma_local_v1/baseline_normalized/out4096/docred_causal/eval_5/predictions.jsonl,10,dev_998,rows 5/998
+gemma,eventstoryline,baseline,results/kbs_gemma_local_v1/baseline_normalized/out4096/eventstoryline/eval_5/predictions.jsonl,10,all_443,rows 5/443
+gemma,fincausal,baseline,results/kbs_gemma_local_v1/baseline_normalized/out4096/fincausal/eval_5/predictions.jsonl,10,all_967,rows 5/967
+gemma,maven_ere,baseline,results/kbs_gemma_local_v1/baseline_normalized/out4096/maven_ere/eval_5/predictions.jsonl,10,all_3516,rows 5/3516
+gemma,causalbank,chunk_orag,results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/causalbank/eval_5/predictions.jsonl,10,all_1080,rows 5/1080
+gemma,docred_causal,chunk_orag,results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/docred_causal/eval_5/predictions.jsonl,10,dev_998,rows 5/998
+gemma,eventstoryline,chunk_orag,results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/eventstoryline/eval_5/predictions.jsonl,10,all_443,rows 5/443
+gemma,fincausal,chunk_orag,results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/fincausal/eval_5/predictions.jsonl,10,all_967,rows 5/967
+gemma,maven_ere,chunk_orag,results/kbs_gemma_local_v1/chunk_orag_3shot_native/out4096/maven_ere/eval_5/predictions.jsonl,10,all_3516,rows 5/3516
+gemma,causalbank,cot,results/kbs_gemma_local_v1/cot_2call_normalized/out4096/causalbank/eval_5/predictions.jsonl,10,all_1080,rows 5/1080
+gemma,docred_causal,cot,results/kbs_gemma_local_v1/cot_2call_normalized/out4096/docred_causal/eval_5/predictions.jsonl,10,dev_998,rows 5/998
+gemma,eventstoryline,cot,results/kbs_gemma_local_v1/cot_2call_normalized/out4096/eventstoryline/eval_5/predictions.jsonl,10,all_443,rows 5/443
+gemma,fincausal,cot,results/kbs_gemma_local_v1/cot_2call_normalized/out4096/fincausal/eval_5/predictions.jsonl,10,all_967,rows 5/967
+gemma,maven_ere,cot,results/kbs_gemma_local_v1/cot_2call_normalized/out4096/maven_ere/eval_5/predictions.jsonl,10,all_3516,rows 5/3516
+gemma,causalbank,growlrag,results/kbs_gemma_local_v1/growlrag_3shot_native/out4096/causalbank/eval_5/predictions.jsonl,10,all_1080,rows 5/1080
+gemma,docred_causal,growlrag,results/kbs_gemma_local_v1/growlrag_3shot_native/out4096/docred_causal/eval_5/predictions.jsonl,10,dev_998,rows 5/998
+gemma,eventstoryline,growlrag,results/kbs_gemma_local_v1/growlrag_3shot_native/out4096/eventstoryline/eval_5/predictions.jsonl,10,all_443,rows 5/443
+gemma,fincausal,growlrag,results/kbs_gemma_local_v1/growlrag_3shot_native/out4096/fincausal/eval_5/predictions.jsonl,10,all_967,rows 5/967
+gemma,maven_ere,growlrag,results/kbs_gemma_local_v1/growlrag_3shot_native/out4096/maven_ere/eval_5/predictions.jsonl,10,all_3516,rows 5/3516
+gemma,causalbank,growlrag,results/kbs_gemma_local_v1/growlrag_3shot_repaired_v1/out4096/causalbank/eval_5/predictions.jsonl,12,all_1080,rows 5/1080
+gemma,maven_ere,growlrag,results/kbs_gemma_local_v1/growlrag_3shot_repaired_v1/out4096/maven_ere/eval_5/predictions.jsonl,12,all_3516,rows 5/3516
+gemma,causalbank,icl,results/kbs_gemma_local_v1/icl_3shot_normalized/out4096/causalbank/eval_5/predictions.jsonl,10,all_1080,rows 5/1080
+gemma,docred_causal,icl,results/kbs_gemma_local_v1/icl_3shot_normalized/out4096/docred_causal/eval_5/predictions.jsonl,10,dev_998,rows 5/998
+gemma,eventstoryline,icl,results/kbs_gemma_local_v1/icl_3shot_normalized/out4096/eventstoryline/eval_5/predictions.jsonl,10,all_443,rows 5/443
+gemma,fincausal,icl,results/kbs_gemma_local_v1/icl_3shot_normalized/out4096/fincausal/eval_5/predictions.jsonl,10,all_967,rows 5/967
+gemma,maven_ere,icl,results/kbs_gemma_local_v1/icl_3shot_normalized/out4096/maven_ere/eval_5/predictions.jsonl,10,all_3516,rows 5/3516
+gemma,causalbank,ograg,results/kbs_gemma_local_v1/ograg_3shot_native/out4096/causalbank/eval_5/predictions.jsonl,10,all_1080,rows 5/1080
+gemma,docred_causal,ograg,results/kbs_gemma_local_v1/ograg_3shot_native/out4096/docred_causal/eval_5/predictions.jsonl,10,dev_998,rows 5/998
+gemma,eventstoryline,ograg,results/kbs_gemma_local_v1/ograg_3shot_native/out4096/eventstoryline/eval_5/predictions.jsonl,10,all_443,rows 5/443
+gemma,fincausal,ograg,results/kbs_gemma_local_v1/ograg_3shot_native/out4096/fincausal/eval_5/predictions.jsonl,10,all_967,rows 5/967
+gemma,maven_ere,ograg,results/kbs_gemma_local_v1/ograg_3shot_native/out4096/maven_ere/eval_5/predictions.jsonl,10,all_3516,rows 5/3516
+gemma,causalbank,ograg,results/kbs_gemma_local_v1/ograg_3shot_repaired_v1/out4096/causalbank/eval_5/predictions.jsonl,12,all_1080,rows 5/1080
+gemma,docred_causal,ograg,results/kbs_gemma_local_v1/ograg_3shot_repaired_v1/out4096/docred_causal/eval_5/predictions.jsonl,12,dev_998,rows 5/998
+gemma,eventstoryline,ograg,results/kbs_gemma_local_v1/ograg_3shot_repaired_v1/out4096/eventstoryline/eval_5/predictions.jsonl,12,all_443,rows 5/443
+gemma,fincausal,ograg,results/kbs_gemma_local_v1/ograg_3shot_repaired_v1/out4096/fincausal/eval_5/predictions.jsonl,12,all_967,rows 5/967
+gemma,maven_ere,ograg,results/kbs_gemma_local_v1/ograg_3shot_repaired_v1/out4096/maven_ere/eval_5/predictions.jsonl,12,all_3516,rows 5/3516
+gptoss,causalbank,marag,results/kbs_provider_ab/marag_optimized_remaining_v1/causalbank/eval_20/predictions.jsonl,0,all_1080,rows 20/1080
+gptoss,eventstoryline,marag,results/kbs_provider_ab/marag_optimized_remaining_v1/eventstoryline/eval_20/predictions.jsonl,20,all_443,rows 20/443
+gptoss,fincausal,marag,results/kbs_provider_ab/marag_optimized_remaining_v1/fincausal/eval_20/predictions.jsonl,0,all_967,rows 20/967
+gptoss,maven_ere,marag,results/kbs_provider_ab/marag_optimized_remaining_v1/maven_ere/eval_20/predictions.jsonl,0,all_3516,rows 20/3516
+gptoss,causalbank,arag,results/kbs_provider_ab/original_agentic_3shot_v1/causalbank/arag/eval_20/predictions.jsonl,15,all_1080,rows 20/1080
+gptoss,causalbank,simple,results/kbs_provider_ab/original_agentic_3shot_v1/causalbank/simple/eval_20/predictions.jsonl,15,all_1080,rows 20/1080
+gptoss,docred_causal,arag,results/kbs_provider_ab/original_agentic_3shot_v1/docred_causal/arag/eval_20/predictions.jsonl,15,dev_998,rows 20/998
+gptoss,docred_causal,simple,results/kbs_provider_ab/original_agentic_3shot_v1/docred_causal/simple/eval_20/predictions.jsonl,15,dev_998,rows 20/998
+gptoss,eventstoryline,arag,results/kbs_provider_ab/original_agentic_3shot_v1/eventstoryline/arag/eval_20/predictions.jsonl,15,all_443,rows 20/443
+gptoss,eventstoryline,simple,results/kbs_provider_ab/original_agentic_3shot_v1/eventstoryline/simple/eval_20/predictions.jsonl,15,all_443,rows 20/443
+gptoss,fincausal,arag,results/kbs_provider_ab/original_agentic_3shot_v1/fincausal/arag/eval_20/predictions.jsonl,15,all_967,rows 20/967
+gptoss,fincausal,simple,results/kbs_provider_ab/original_agentic_3shot_v1/fincausal/simple/eval_20/predictions.jsonl,15,all_967,rows 20/967
+gptoss,maven_ere,arag,results/kbs_provider_ab/original_agentic_3shot_v1/maven_ere/arag/eval_20/predictions.jsonl,15,all_3516,rows 20/3516
+gptoss,maven_ere,simple,results/kbs_provider_ab/original_agentic_3shot_v1/maven_ere/simple/eval_20/predictions.jsonl,15,all_3516,rows 20/3516
+gemma,fincausal,growlrag,results/kbs_gemma_local_v1/growlrag_3shot_native/out4096/fincausal/rows,10,all_967,ambiguous duplicate source identity FinCausal - a39155e8dec741b9
+gemma,fincausal,marag,results/kbs_gemma_local_v1/marag_hybrid_v1/out4096/fincausal/records,10,all_967,ambiguous duplicate source identity FinCausal - a39155e8dec741b9
+gemma,fincausal,ograg,results/kbs_gemma_local_v1/ograg_3shot_repaired_v1/out4096/fincausal/rows,12,all_967,ambiguous duplicate source identity FinCausal - a39155e8dec741b9
+gptoss,fincausal,marag,results/kbs_provider_ab/marag_bounded_dataset_tuning_v1/fincausal/4k_low_noverify/records,0,all_967,ambiguous duplicate source identity FinCausal - a39155e8dec741b9
+gptoss,fincausal,chunk_orag,results/kbs_provider_ab/original_ontology_methods_three_shots/fincausal/chunk_orag/preferred/original_generation/records,20,all_967,ambiguous duplicate source identity FinCausal - a39155e8dec741b9
+gptoss,fincausal,ograg,results/kbs_provider_ab/original_ontology_methods_three_shots/fincausal/ograg/preferred/original_generation/records,20,all_967,ambiguous duplicate source identity FinCausal - a39155e8dec741b9

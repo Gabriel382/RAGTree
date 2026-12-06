@@ -1,0 +1,109 @@
+ORIGINAL SOURCE VERIFIED: 131 files
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768} no paid API
+causalbank: 1080/1080 rows; ontology=wordnetfull; 3-shot source=resulted_from; ids=['CausalBank - e324949663db4295', 'CausalBank - 1888564a59facd05', 'CausalBank - cf8297eed0ceeb3d']; retrieval={'include_unrestricted_properties': True, 'max_properties': 120, 'max_classes': 200, 'pick': 'candidates'}; output /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/growlrag_3shot_repaired_v1/out4096/causalbank
+causalbank loading original ontology graph
+causalbank ontology triples 1657530 load_seconds 44.07 empty_property_scan_optimized True
+causalbank: cached=5 pending=1075
+causalbank: cumulative 53/1080; errors=0
+causalbank: cumulative 101/1080; errors=0
+causalbank: cumulative 149/1080; errors=0
+causalbank: cumulative 197/1080; errors=0
+causalbank: cumulative 245/1080; errors=0
+causalbank: cumulative 293/1080; errors=0
+causalbank: cumulative 341/1080; errors=0
+causalbank: cumulative 389/1080; errors=0
+causalbank: cumulative 437/1080; errors=0
+causalbank: cumulative 485/1080; errors=0
+causalbank: cumulative 533/1080; errors=0
+causalbank: cumulative 581/1080; errors=0
+causalbank: cumulative 629/1080; errors=0
+causalbank: cumulative 677/1080; errors=0
+causalbank: cumulative 725/1080; errors=0
+causalbank: cumulative 773/1080; errors=0
+causalbank: cumulative 821/1080; errors=0
+causalbank: cumulative 869/1080; errors=0
+causalbank: cumulative 917/1080; errors=0
+causalbank: cumulative 965/1080; errors=0
+causalbank: cumulative 1013/1080; errors=0
+causalbank: cumulative 1061/1080; errors=0
+causalbank: cumulative 1080/1080; errors=0
+GROWLRAG COMPLETE: causalbank {"precision": 0.801190869996692, "recall": 0.014493447429836635, "f1": 0.028471842617246508} alias {"precision": 0.801190869996692, "recall": 0.014493447429836635, "f1": 0.028471842617246508} diagnostics {'native_json_valid': 1072, 'native_json_invalid': 8, 'bare_json_valid': 0, 'truncated': 0, 'nonempty_fragment': 1080} /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/growlrag_3shot_repaired_v1/out4096/causalbank/eval_1080/metrics.json
+maven_ere: 3516/3516 rows; ontology=EventKG; 3-shot source=train; ids=['MAVEN_ERE - 2002c29914e6d8b5', 'MAVEN_ERE - b9c7a237df1cee08', 'MAVEN_ERE - 551c33b915b4eb70']; retrieval={'include_unrestricted_properties': True, 'max_properties': 120, 'max_classes': 200, 'pick': 'candidates'}; output /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/growlrag_3shot_repaired_v1/out4096/maven_ere
+maven_ere loading original ontology graph
+maven_ere ontology triples 18 load_seconds 0.0 empty_property_scan_optimized False
+maven_ere: cached=5 pending=3511
+maven_ere: cumulative 53/3516; errors=0
+maven_ere: cumulative 101/3516; errors=0
+maven_ere: cumulative 149/3516; errors=0
+maven_ere: cumulative 197/3516; errors=0
+maven_ere: cumulative 245/3516; errors=0
+maven_ere: cumulative 293/3516; errors=0
+maven_ere: cumulative 341/3516; errors=0
+maven_ere: cumulative 389/3516; errors=0
+maven_ere: cumulative 437/3516; errors=0
+maven_ere: cumulative 485/3516; errors=0
+maven_ere: cumulative 533/3516; errors=0
+maven_ere: cumulative 581/3516; errors=0
+maven_ere: cumulative 629/3516; errors=0
+maven_ere: cumulative 677/3516; errors=0
+maven_ere: cumulative 725/3516; errors=0
+maven_ere: cumulative 773/3516; errors=0
+maven_ere: cumulative 821/3516; errors=0
+maven_ere: cumulative 869/3516; errors=0
+maven_ere: cumulative 917/3516; errors=0
+maven_ere: cumulative 965/3516; errors=0
+maven_ere: cumulative 1013/3516; errors=0
+maven_ere: cumulative 1061/3516; errors=0
+maven_ere: cumulative 1109/3516; errors=0
+maven_ere: cumulative 1157/3516; errors=0
+maven_ere: cumulative 1205/3516; errors=0
+maven_ere: cumulative 1253/3516; errors=0
+maven_ere: cumulative 1301/3516; errors=0
+maven_ere: cumulative 1349/3516; errors=0
+maven_ere: cumulative 1397/3516; errors=0
+maven_ere: cumulative 1445/3516; errors=0
+maven_ere: cumulative 1493/3516; errors=0
+maven_ere: cumulative 1541/3516; errors=0
+maven_ere: cumulative 1589/3516; errors=0
+maven_ere: cumulative 1637/3516; errors=0
+maven_ere: cumulative 1685/3516; errors=0
+maven_ere: cumulative 1733/3516; errors=0
+maven_ere: cumulative 1781/3516; errors=0
+maven_ere: cumulative 1829/3516; errors=0
+maven_ere: cumulative 1877/3516; errors=0
+maven_ere: cumulative 1925/3516; errors=0
+maven_ere: cumulative 1973/3516; errors=0
+maven_ere: cumulative 2021/3516; errors=0
+maven_ere: cumulative 2069/3516; errors=0
+maven_ere: cumulative 2117/3516; errors=0
+maven_ere: cumulative 2165/3516; errors=0
+maven_ere: cumulative 2213/3516; errors=0
+maven_ere: cumulative 2261/3516; errors=0
+maven_ere: cumulative 2309/3516; errors=0
+maven_ere: cumulative 2357/3516; errors=0
+maven_ere: cumulative 2405/3516; errors=0
+maven_ere: cumulative 2453/3516; errors=0
+maven_ere: cumulative 2501/3516; errors=0
+maven_ere: cumulative 2549/3516; errors=0
+maven_ere: cumulative 2597/3516; errors=0
+maven_ere: cumulative 2645/3516; errors=0
+maven_ere: cumulative 2693/3516; errors=0
+maven_ere: cumulative 2741/3516; errors=0
+maven_ere: cumulative 2789/3516; errors=0
+maven_ere: cumulative 2837/3516; errors=0
+maven_ere: cumulative 2885/3516; errors=0
+maven_ere: cumulative 2933/3516; errors=0
+maven_ere: cumulative 2981/3516; errors=0
+maven_ere: cumulative 3029/3516; errors=0
+maven_ere: cumulative 3077/3516; errors=0
+maven_ere: cumulative 3125/3516; errors=0
+maven_ere: cumulative 3173/3516; errors=0
+maven_ere: cumulative 3221/3516; errors=0
+maven_ere: cumulative 3269/3516; errors=0
+maven_ere: cumulative 3317/3516; errors=0
+maven_ere: cumulative 3365/3516; errors=0
+maven_ere: cumulative 3413/3516; errors=0
+maven_ere: cumulative 3461/3516; errors=0
+maven_ere: cumulative 3509/3516; errors=0
+maven_ere: cumulative 3516/3516; errors=0
+GROWLRAG COMPLETE: maven_ere {"precision": 0.14230878589707135, "recall": 0.06526274612074585, "f1": 0.08948685857321652} alias {"precision": 0.14230878589707135, "recall": 0.06526274612074585, "f1": 0.08948685857321652} diagnostics {'native_json_valid': 3291, 'native_json_invalid': 225, 'bare_json_valid': 0, 'truncated': 136, 'nonempty_fragment': 3516} /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/growlrag_3shot_repaired_v1/out4096/maven_ere/eval_3516/metrics.json

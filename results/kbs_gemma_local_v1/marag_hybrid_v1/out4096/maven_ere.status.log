@@ -1,0 +1,5 @@
+ORIGINAL SOURCE VERIFIED: 143 files
+DOCRED LOCK VERIFIED: asym_16_8_4 {"alias":true,"caps":{"base":16384,"gap":8192,"verifier":4096},"effort":null,"gap":true,"kg":"historical","rounds":1,"verifier":true,"web":true}
+maven_ere: 3516 rows; ontology=EventKG; KG verified {'num_docs': 2828, 'num_triples': 36316, 'num_nodes': 67146, 'num_edges': 36316}; KG-source ID overlap=2828; 3 shot rows, 3 distinct IDs
+  examples: ['MAVEN_ERE - 2002c29914e6d8b5', 'MAVEN_ERE - b9c7a237df1cee08', 'MAVEN_ERE - 551c33b915b4eb70']
+STATUS maven_ere 3516/3516 {'api': 3516} F1 6.7142 API observed USD 4.10275

@@ -1,0 +1,6 @@
+dataset,n_methods,spearman_rho
+eventstoryline,9,0.21666666666666667
+fincausal,8,0.19047619047619052
+docred_causal,7,0.14285714285714288
+causalbank,8,0.523809523809524
+maven_ere,10,0.19999999999999998

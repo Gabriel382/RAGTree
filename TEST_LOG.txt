@@ -1,0 +1,22 @@
+ORIGINAL SOURCE VERIFIED: 130 files
+COT eventstoryline: selected 1/3 remaining; original two calls, no ICL examples; output /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/full
+LOCAL MODEL VERIFIED: openai/gpt-oss-20b port 8000
+COT eventstoryline: selected 1/3 remaining; original two calls, no ICL examples; output /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/full
+cached 0 pending 1
+eventstoryline: 1/1 new rows attempted; errors=0
+COT LOCAL COMPLETE: eventstoryline {"precision": 1.0, "recall": 1.0, "f1": 1.0} /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/full/eval_1/metrics.json
+LOCAL MODEL VERIFIED: openai/gpt-oss-20b port 8000
+COT eventstoryline: selected 3/3 remaining; original two calls, no ICL examples; output /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/full
+cached 1 pending 2
+eventstoryline: 2/2 new rows attempted; errors=0
+COT LOCAL COMPLETE: eventstoryline {"precision": 1.0, "recall": 1.0, "f1": 1.0} /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/full/eval_3/metrics.json
+LOCAL MODEL VERIFIED: openai/gpt-oss-20b port 8000
+COT eventstoryline: selected 3/3 remaining; original two calls, no ICL examples; output /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/full
+cached 3 pending 0
+COT LOCAL COMPLETE: eventstoryline {"precision": 1.0, "recall": 1.0, "f1": 1.0} /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/full/eval_3/metrics.json
+LOCAL MODEL VERIFIED: openai/gpt-oss-20b port 8000
+COT eventstoryline: selected 2/2 remaining; original two calls, no ICL examples; output /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/supplement_989feb49a14c
+cached 0 pending 2
+eventstoryline: 2/2 new rows attempted; errors=0
+COT LOCAL COMPLETE: eventstoryline {"precision": 1.0, "recall": 1.0, "f1": 1.0} /tmp/tmpgdhpggls/results/kbs_closeout_local_v1/cot/eventstoryline/supplement_989feb49a14c/eval_2/metrics.json
+PASS: strict row alignment incl duplicate IDs, dry-run, two archived CoT calls, pilot/full checkpoint reuse, separate missing-only supplement, evaluator

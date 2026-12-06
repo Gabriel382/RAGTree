@@ -1,0 +1,6 @@
+[communitykgrag] Building graph + Louvain communities...
+[communitykgrag] Embedding nodes on device=cpu ...
+Batches:   0%|          | 0/4 [00:00<?, ?it/s]Batches:  25%|██▌       | 1/4 [00:00<00:00,  4.83it/s]Batches:  50%|█████     | 2/4 [00:00<00:00,  6.16it/s]Batches: 100%|██████████| 4/4 [00:00<00:00,  9.33it/s]Batches: 100%|██████████| 4/4 [00:00<00:00,  8.21it/s]
+[communitykgrag] built at: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_index_build_20261205/eventstoryline/community/rep1/index/eventstoryline
+  nodes=119 edges=147 sentences=147 communities=27
+  community index: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_index_build_20261205/eventstoryline/community/rep1/index/eventstoryline/faiss.community.index

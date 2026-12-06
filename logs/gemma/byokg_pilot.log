@@ -1,0 +1,170 @@
+ORIGINAL SOURCE: VERIFIED archive (SHA-256 manifest, 138 files)
+INSTALLED SOURCE DRIFT (isolated archive used; installed files untouched):
+    configs/default.yaml
+    ragtree/processing/orchestrators/relations_runner.py
+    ragtree/processing/rag/base_strategy.py
+    ragtree/processing/rag/strategies/marag_relations.py
+    ragtree/services/llm/llm.py
+(*) ORIGINAL BYOKG-RAG + EXPLICIT 3 SHOTS / local vLLM
+DATASET eventstoryline: all_rows=443 full_rows=254 evaluation_filter=full
+Historical notebook: --doc-type-filter full (254 docs); KG: first 10 full docs.
+Selected for evaluation: 5 / 254
+Original system prompt chars: 490 original KG path: data/kg/eventstoryline__types=full_skip=0_limit=10__kg.json
+Examples: 3 actual labelled documents, IDs:
+  EventStoryLine - 1_10ecbplus
+  EventStoryLine - 1_11ecbplus
+  EventStoryLine - 1_12ecbplus
+HISTORICAL KG CONTENT: PASS; exact original builder result matched: 10 full docs, 147 gold edges, 119 nodes
+KG original stats: {'num_docs': 10, 'num_triples': 147, 'num_nodes': 119, 'num_edges': 147} KG-source overlap in selected: 5
+3-shot overlap in selected: 3 gold-derived per-doc relation-label schemas: YES
+Generation overrides (original NONE): {'max_tokens': 4096, 'temperature': 0.0, 'reasoning_effort': None}
+FULL NATIVE KG RETRIEVAL AUDIT: eventstoryline/byokg {"docs": 254, "nonempty_context": 10, "retrieved_triples": 147, "docs_with_entities": 254, "outside_source_and_demos": 244, "outside_source_and_demos_nonempty": 0}
+3-shot prompt parity: PASS; original KG retrieval, original user format, 3 separate examples
+CHECKPOINT cached=0 pending=5 sample=5 workers=8 batch=48
+OUTPUT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_native/out4096/eventstoryline/local_gemma_full_254
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796261536, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-9a11d225f3a3dbc2', 'object': 'model_permission', 'created': 1796261536, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+local vLLM local single-document precheck saved: 00000-7ae8acea80abcff4
+WAVE 1: saved 4/4 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 5, "docs_with_entities": 5, "nonempty_context": 5, "retrieved_items": 73, "native_json_valid": 5, "native_json_invalid": 0, "truncated": 0}
+
+=== FINISHED EventStoryLine / BYOKG-RAG (full): 5/254; MICRO-F1 = 100.0000% ===
+ TP=72 FP=0 FN=0
+ F1 EXCLUDING KG gold-source and demonstration docs: 0.0000% (0 docs)
+ historical BYOKG-RAG EventStoryLine reported F1: 11.89%; original notebook uses --doc-type-filter full; current 3-shot/model protocol differs
+ completed, report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_native/out4096/eventstoryline/local_gemma_full_254/comparison.json
+ORIGINAL SOURCE: VERIFIED archive (SHA-256 manifest, 138 files)
+INSTALLED SOURCE DRIFT (isolated archive used; installed files untouched):
+    configs/default.yaml
+    ragtree/processing/orchestrators/relations_runner.py
+    ragtree/processing/rag/base_strategy.py
+    ragtree/processing/rag/strategies/marag_relations.py
+    ragtree/services/llm/llm.py
+(*) ORIGINAL BYOKG-RAG + EXPLICIT 3 SHOTS / local vLLM
+DATASET fincausal: all_rows=967 train_rows=24 evaluation_filter=all
+Historical notebook: KG from ALL train.csv docs; evaluate ALL 967 docs.
+Selected for evaluation: 5 / 967
+Original system prompt chars: 490 original KG path: data/kg/fincausal__types=train.csv_skip=0_limit=None__kg.json
+Examples: 3 actual labelled ROWS, IDs:
+  FinCausal - a39155e8dec741b9
+  FinCausal - a39155e8dec741b9
+  FinCausal - e5f6f22cf77ec792
+Distinct shot document IDs: 2
+NOTE: this matches OntoRAG shot-row policy; FinCausal may repeat a document ID.
+HISTORICAL KG CONTENT: PASS; verified against original builder: 24 train.csv docs, 24 gold edges, 48 nodes
+KG original stats: {'num_docs': 24, 'num_triples': 24, 'num_nodes': 48, 'num_edges': 24} KG-source overlap in selected: 0 / 5
+3-shot overlap in selected: 0 gold-derived per-doc relation-label schemas: YES
+Generation overrides (original NONE): {'max_tokens': 4096, 'temperature': 0.0, 'reasoning_effort': None}
+FULL NATIVE KG RETRIEVAL AUDIT: fincausal/byokg {"docs": 967, "nonempty_context": 24, "retrieved_triples": 24, "docs_with_entities": 956, "outside_source_and_demos": 943, "outside_source_and_demos_nonempty": 0}
+3-shot prompt parity: PASS; original KG retrieval, original user format, 3 separate examples
+CHECKPOINT cached=0 pending=5 sample=5 workers=8 batch=48
+OUTPUT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_native/out4096/fincausal/local_gemma_all_967
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796261566, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-a94b91f2c5897495', 'object': 'model_permission', 'created': 1796261566, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+local vLLM local single-document precheck saved: 00000-b96b89beaff56692
+WAVE 1: saved 4/4 errors=0 pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 5, "docs_with_entities": 0, "nonempty_context": 0, "retrieved_items": 0, "native_json_valid": 5, "native_json_invalid": 0, "truncated": 0, "outside_source_and_demos": 5, "outside_source_and_demos_nonempty": 0, "bare_json_valid": 5}
+
+=== FINISHED FinCausal / BYOKG-RAG (all): 5/967; MICRO-F1 = 0.0000% ===
+ TP=0 FP=0 FN=0
+ F1 EXCLUDING KG gold-source and demonstration docs: 0.0000% (5 docs)
+ historical BYOKG-RAG FinCausal reported F1: 97.66%; original KG uses all train.csv gold docs; 3-shot/model protocol differs
+ completed, report: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_native/out4096/fincausal/local_gemma_all_967/comparison.json
+ORIGINAL SOURCE: VERIFIED archive (SHA-256 manifest, 138 files)
+INSTALLED SOURCE DRIFT (isolated archive used; installed files untouched):
+    configs/default.yaml
+    ragtree/processing/orchestrators/relations_runner.py
+    ragtree/processing/rag/base_strategy.py
+    ragtree/processing/rag/strategies/marag_relations.py
+    ragtree/services/llm/llm.py
+(*) ORIGINAL BYOKG-RAG + EXPLICIT 3 SHOTS; Gemma FP8 / local vLLM
+DATASET ORDER: docred_causal (998) -> causalbank (1080) -> maven_ere (3516)
+NOTE: archival BYOKG-RAG used 0 examples; 3 examples are the requested experimental extension.
+PREFLIGHT ALL datasets + historical gold-KGs BEFORE any local calls:
+HISTORICAL KG CONTENT: PASS; verified against original builder: 3053 train_annotated docs, 38180 gold edges, 59493 nodes
+  docred_causal: evaluation=998, KG_source=3053 train_annotated docs, KG scored overlap=0, demonstrations=3, distinct demo IDs=3
+    demonstrations:
+      DocRED - 39e574424a501d33
+      DocRED - 00788364adf6ddea
+      DocRED - a5bb5cc725208e81
+HISTORICAL KG CONTENT: PASS; verified against original builder: 20 resulted_from docs, 2402 gold edges, 173 nodes
+  causalbank: evaluation=1080, KG_source=20 resulted_from docs, KG scored overlap=20, demonstrations=3, distinct demo IDs=3
+    demonstrations:
+      CausalBank - e324949663db4295
+      CausalBank - 1888564a59facd05
+      CausalBank - cf8297eed0ceeb3d
+HISTORICAL KG CONTENT: PASS; verified against original builder: 2828 train docs, 36316 gold edges, 67146 nodes
+  maven_ere: evaluation=3516, KG_source=2828 train docs, KG scored overlap=2828, demonstrations=3, distinct demo IDs=3
+    demonstrations:
+      MAVEN_ERE - 551c33b915b4eb70
+      MAVEN_ERE - 2002c29914e6d8b5
+      MAVEN_ERE - b9c7a237df1cee08
+PREFLIGHT ALL PASS; none of the installed RAGTree files was modified.
+
+[docred_causal] Original notebook: KG source=train_annotated (all rows, skip=0), evaluation=dev: 5/998 docs
+  original KG: /home/galencarmedeiro/git/postdoc/ragtree/data/kg/docred_causal__types=train_annotated_skip=0_limit=None__kg.json; source-overlap=0; example-overlap=0; GOLD-derived allowed relation keys: YES
+  original KG retrieval: 1 hop, max 200 triples; original generation overrides: NONE unless explicitly requested
+  explicit 3 examples: 3 rows, 3 distinct IDs, pool=dev
+FULL NATIVE KG RETRIEVAL AUDIT: docred_causal/byokg {"docs": 998, "nonempty_context": 0, "retrieved_triples": 0, "docs_with_entities": 998, "outside_source_and_demos": 995, "outside_source_and_demos_nonempty": 0}
+  original strategy KG prompt + 3 labeled examples: PASS
+  CHECKPOINT cached=0 pending=5 workers=8 batch=48 at /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_native/out4096/docred_causal/local_gemma_dev_998
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796261632, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-96008733314ab486', 'object': 'model_permission', 'created': 1796261632, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+  local single-document precheck saved: 00000-622475583f26224f
+  [docred_causal] wave 1: saved 4/4, errors=0, pending=0
+KG RETRIEVAL + JSON DIAGNOSTICS: {"docs": 5, "docs_with_entities": 5, "nonempty_context": 0, "retrieved_items": 0, "native_json_valid": 5, "native_json_invalid": 0, "truncated": 0, "outside_source_and_demos": 5, "outside_source_and_demos_nonempty": 0}
+
+=== FINISHED BYOKG-RAG / docred_causal: 5/998; MICRO-F1 = 15.3846% ===
+ TP=6 FP=10 FN=56
+ F1 excluding KG-source and demonstration documents: 15.3846% (5 docs)
+ KG-source overlap: 0 documents; 3-shot overlap: 0
+ Historical notebook used NO demonstrations; three-shot protocol differs.
+ REPORT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_native/out4096/docred_causal/local_gemma_dev_998/comparison.json
+  updated cumulative summary: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_native/out4096/summary_sample_5_completed.json
+
+[causalbank] Original notebook: KG source=resulted_from (all rows, skip=0), evaluation=all: 5/1080 docs
+  original KG: /home/galencarmedeiro/git/postdoc/ragtree/data/kg/causalbank__types=resulted_from_skip=0_limit=None__kg.json; source-overlap=5; example-overlap=3; GOLD-derived allowed relation keys: YES
+  original KG retrieval: 1 hop, max 200 triples; original generation overrides: NONE unless explicitly requested
+  explicit 3 examples: 3 rows, 3 distinct IDs, pool=resulted_from
+FULL NATIVE KG RETRIEVAL AUDIT: causalbank/byokg {"docs": 1080, "nonempty_context": 268, "retrieved_triples": 45492, "docs_with_entities": 1080, "outside_source_and_demos": 1060, "outside_source_and_demos_nonempty": 248}
+  original strategy KG prompt + 3 labeled examples: PASS
+  CHECKPOINT cached=0 pending=5 workers=8 batch=48 at /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_gemma_local_v1/byokg_3shot_native/out4096/causalbank/local_gemma_all_1080
+LOCAL MODEL VERIFIED: {'id': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'object': 'model', 'created': 1796261648, 'owned_by': 'vllm', 'root': 'RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic', 'parent': None, 'max_model_len': 32768, 'permission': [{'id': 'modelperm-96b9d648f3e7e9ea', 'object': 'model_permission', 'created': 1796261648, 'allow_create_engine': False, 'allow_sampling': True, 'allow_logprobs': True, 'allow_search_indices': False, 'allow_view': True, 'allow_fine_tuning': False, 'organization': '*', 'group': None, 'is_blocking': False}]} ; no paid API
+Traceback (most recent call last):
+  File "/home/galencarmedeiro/git/postdoc/ragtree/kbs_gemma_kg_support.py", line 33, in chat
+    payload=api('chat/completions',body,self.args.timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/galencarmedeiro/git/postdoc/ragtree/kbs_gemma_kg_support.py", line 15, in api
+    with request.build_opener(request.ProxyHandler({}),NoRedirect()).open(req,timeout=timeout) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/galencarmedeiro/git/postdoc/ragtree/kbs_gemma_byokg_remaining_local.py", line 583, in <module>
+    main()
+  File "/home/galencarmedeiro/git/postdoc/ragtree/kbs_gemma_byokg_remaining_local.py", line 564, in main
+    result=run_dataset(repo,cfg,a,ds,verified[ds],imports)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/galencarmedeiro/git/postdoc/ragtree/kbs_gemma_byokg_remaining_local.py", line 482, in run_dataset
+    rid,rec=run_one(first)
+            ^^^^^^^^^^^^^^
+  File "/home/galencarmedeiro/git/postdoc/ragtree/kbs_gemma_byokg_remaining_local.py", line 470, in run_one
+    answer,finish,usage,raw,body=client.chat(messages)
+                                 ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/galencarmedeiro/git/postdoc/ragtree/kbs_gemma_kg_support.py", line 40, in chat
+    if ex.code not in (408,429,500,502,503,504) or attempt==self.args.retries:raise RuntimeError(f'Local HTTP {ex.code}: {detail}') from ex
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Local HTTP 400: {"error":{"message":"This model's maximum context length is 32768 tokens. However, your prompt contains at least 32769 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=32769)","type":"BadRequestError","param":"input_tokens","code":400}}

@@ -1,0 +1,22 @@
+SUPPLEMENT historical conditions: 246 / 246; issues: 0
+MAIN candidate sources validated: 170 errors: 55
+MAIN selected: 102 /120
+{
+  "stage": "all",
+  "main_selected": 102,
+  "main_expected": 120,
+  "supplement_historical_conditions": 246,
+  "supplement_expected": 246,
+  "supplement_errors": 0,
+  "bootstrap_replicates": 2000,
+  "permutation_replicates": 10000,
+  "notes": [
+    "Document-ID clustered bootstrap and paired swap tests; Holm correction separately over all main comparisons and all supplementary comparisons.",
+    "Pairwise tests use common document IDs with matching gold multisets; same_population marks whether whole populations match.",
+    "Native main predictions preserved; supplementary historical metrics plus outer-fence-only ICL rescoring applied to both models.",
+    "No automatic reruns; missing resource metrics remain missing. Runtime sums are not parallel wall-clock time.",
+    "Historical KG overlap and differing configurations limit interpretation; supplementary historical OG-RAG matcher differs from repaired main Gemma.",
+    "Run source selection uses known run paths and, when available, logged final scores as identity fingerprints, never maximizes F1. Verify selected sources and any remaining ambiguities."
+  ]
+}
+OUTPUT: /home/galencarmedeiro/git/postdoc/ragtree/results/kbs_offline_stats_v1

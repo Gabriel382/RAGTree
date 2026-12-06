@@ -1,0 +1,13 @@
+# Gemma local KG-RAG campaign
+
+Extract at the RAGTree repository root. Activate the existing postdocvenv. Requires the historical `kbs_byokg_original` and `kbs_kgrag_original` archives (their SHA256 manifests are verified by the recovered launchers), data and graphs, CommunityRAG index artifacts, cached BAAI/bge-m3, and local vLLM Gemma FP8 on 127.0.0.1:8001 with max context 32768.
+
+```
+bash run_gemma_kg.sh pilot
+```
+
+In another terminal: `tail -f logs/gemma/{byokg,community,triple}_pilot.log`. Inspect full native KG retrieval audits and pilot diagnostic/score reports. The audit uses native entity-ID retrieval; empty evidence outside KG-source documents can be a genuine coverage limitation. CommunityRAG uses CPU BGE-M3; pilot evidence coverage is measured in actual target prompts. Pilot selection is the original first N, not a random representative sample. Historical population, demonstrations, graph checks, original parser and official evaluator are inherited from the actual previous GPT-OSS launchers. Model transport is replaced, temperature 0, output cap 4096, thinking disabled, no provider or remote API credentials. Requests are restricted to loopback with proxies and redirects disabled. Invalid or truncated answers are retained and evaluated with the native parser; no selective repair. DocRED native scores may differ from alias-normalized scores; compare consistent metrics offline later.
+
+After checking pilot results, `bash run_gemma_kg.sh full`. Uses 8 workers each, 24 combined, separate method logs and output paths; matching pilot records reused. Uses nonblocking method locks to avoid duplicate launches through the shell script. Each method preserves its historical graph, including potential gold-source and demo overlap and gold-derived allowed relation schema. Excluded-document scores and retrieval coverage are reported separately but do not imply independence. BYOKG EventStoryLine uses 254 full rows, not 443 all rows. Full campaign 20,823 evaluations (6,815 BYOKG + 7,004 each Community and Triple). No OpenRouter calls. Historical outputs not touched.
+
+Validation here: Python compilation, CLI help, shell syntax and mocked local transport and evidence diagnostics. Actual archive import, graph/FAISS retrieval and local model inference require server pilot. Community index metadata lacks original KG content hash, so exact historical index provenance cannot be proven. The new output directories have `comparison.json` (latest result) and `comparison_nN.json` per scored population. On error, fix the issue and rerun the same stage, retaining compatible records. Do not mix the original remote launchers into these output folders.

@@ -1,0 +1,12 @@
+KBS PRIMARY CAMPAIGN
+Phases: {'main_gpt': 1}
+Experiment cells: 1 / 120 (full main matrix)
+Model profile: OpenRouter; protocol: controlled_revision_v2
+Documents per cell: ALL
+Parallel cells: 1
+Shards per cell: 3
+Maximum concurrent subprocesses: 3
+Max terminal errors: 30
+No repeats, prompt variants, or sensitivity phases are selected.
+Checkpoint identity is inherited from the existing RAGTree engine.
+Session: 0544057b99594e9fbb3a19c8d2177805

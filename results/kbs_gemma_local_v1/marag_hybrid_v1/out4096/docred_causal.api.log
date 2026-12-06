@@ -1,0 +1,32 @@
+ORIGINAL SOURCE VERIFIED: 143 files
+DOCRED LOCK VERIFIED: asym_16_8_4 {"alias":true,"caps":{"base":16384,"gap":8192,"verifier":4096},"effort":null,"gap":true,"kg":"historical","rounds":1,"verifier":true,"web":true}
+PREFLIGHT docred_causal asym_16_8_4 KG coverage 0 / 998 backend api roles 3
+START docred_causal selected 5 cached 0 pending 5
+BATCH docred_causal saved 5 / 5 errors 0
+STATUS docred_causal 5/998 {'api': 5} F1 55.3191 API observed USD 0.00728
+ORIGINAL SOURCE VERIFIED: 143 files
+DOCRED LOCK VERIFIED: asym_16_8_4 {"alias":true,"caps":{"base":16384,"gap":8192,"verifier":4096},"effort":null,"gap":true,"kg":"historical","rounds":1,"verifier":true,"web":true}
+PREFLIGHT docred_causal asym_16_8_4 KG coverage 0 / 998 backend api roles 3
+START docred_causal selected 998 cached 5 pending 993
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 48 / 48 errors 0
+BATCH docred_causal saved 33 / 33 errors 0
+STATUS docred_causal 998/998 {'api': 998} F1 39.4333 API observed USD 1.69078
